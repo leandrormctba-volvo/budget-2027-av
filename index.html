@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Budget 2027 · Associação Volvo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css?v=1">
+</head>
+<body>
+
+<header class="topo" id="topo">
+  <img src="assets/img/logo-branco.png" alt="Associação Volvo" class="topo-logo">
+  <span class="topo-titulo">Budget 2027 <small>prévia</small></span>
+  <div class="topo-dir">
+    <div class="periodo" role="group" aria-label="Entidade">
+      <span class="periodo-rot">Visão</span>
+      <button data-ent="todos" class="ativo" title="Club + Sociedade">Consolidado</button>
+      <button data-ent="club" title="Somente Associação Volvo Club (comparável com o Budget 2026)">Club</button>
+      <button data-ent="soc" title="Somente Associação Volvo Sociedade">Sociedade</button>
+    </div>
+    <button class="tela-btn" id="btnTela" title="Tela cheia (F)"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3H5a2 2 0 0 0-2 2v3M16 3h3a2 2 0 0 1 2 2v3M8 21H5a2 2 0 0 1-2-2v-3M16 21h3a2 2 0 0 0 2-2v-3"/></svg><span>Tela cheia</span></button>
+  </div>
+</header>
+
+<main class="palco" id="palco">
+
+  <!-- CAPA -->
+  <section class="slide capa ativo" data-titulo="Capa">
+    <div class="capa-brilho"></div>
+    <button class="capa-tela" id="capaTela" title="Tela cheia (F)"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3H5a2 2 0 0 0-2 2v3M16 3h3a2 2 0 0 1 2 2v3M8 21H5a2 2 0 0 1-2-2v-3M16 21h3a2 2 0 0 0 2-2v-3"/></svg><span>Tela cheia</span></button>
+    <div class="capa-conteudo">
+      <img src="assets/img/logo-branco.png" alt="Associação Volvo" class="capa-logo">
+      <div class="capa-linha"></div>
+      <p class="capa-sobre">Apresentação orçamentária</p>
+      <h1>Budget 2027</h1>
+      <p class="capa-sub">Prévia para aprovação · Club e Sociedade</p>
+    </div>
+  </section>
+
+  <!-- RESUMO -->
+  <section class="slide" data-titulo="Resumo">
+    <div class="slide-cab faixa">
+      <span class="tag">01 · Resumo</span>
+      <h2>Budget 2027 em números</h2>
+      <p class="nota">Receitas, despesas e resultado previstos para 2027, por entidade</p>
+    </div>
+    <div class="kpis" id="resKpis"></div>
+    <div class="grafs2 grafs-mensal">
+      <div class="cartao"><h3>Receitas × despesas por entidade</h3><div class="graf graf-alto"><canvas id="gRes"></canvas></div></div>
+      <div class="cartao"><h3>Quadro-resumo</h3><div class="tabela-rolagem sem-limite" id="resTab"></div></div>
+    </div>
+    <div class="cartao insights" id="resIns"></div>
+  </section>
+
+  <!-- RECEITAS -->
+  <section class="slide" data-titulo="Receitas">
+    <div class="slide-cab faixa">
+      <span class="tag">02 · Receitas</span>
+      <h2>1 · Receitas — Budget 2027 × Budget 2026</h2>
+      <p class="nota">Variação = Budget 2027 − Budget 2026. Positivo = vamos prever arrecadar mais.</p>
+    </div>
+    <div class="kpis kpis-grandes" id="recKpis"></div>
+    <div class="grafs2 grafs-mensal">
+      <div class="cartao"><div class="graf graf-alto"><canvas id="gRec"></canvas></div></div>
+      <div class="cartao"><div class="tabela-rolagem sem-limite" id="recTab"></div></div>
+    </div>
+    <div class="cartao insights" id="recIns"></div>
+  </section>
+
+  <!-- RECEITAS DETALHADAS -->
+  <section class="slide" data-titulo="Receitas por grupo">
+    <div class="slide-cab faixa">
+      <span class="tag">03 · Receitas por grupo</span>
+      <h2>Receitas detalhadas por item</h2>
+      <p class="nota">Passe o mouse nas barras para ver a legenda ao lado · clique para abrir o detalhe do item</p>
+    </div>
+    <div class="grafs2 grafs-painel">
+      <div class="cartao"><div class="graf graf-grupos"><canvas id="gRecGrupo"></canvas></div></div>
+      <div class="cartao painel" id="painelRec"></div>
+    </div>
+    <div class="cartao descritivo"><h3>Descritivo dos valores</h3><div class="tabela-rolagem tabela-grande" id="tabRecGrupo"></div></div>
+  </section>
+
+  <!-- DESPESAS -->
+  <section class="slide" data-titulo="Despesas">
+    <div class="slide-cab faixa">
+      <span class="tag">04 · Despesas</span>
+      <h2>2 · Despesas — Budget 2027 × Budget 2026</h2>
+      <p class="nota">Variação = Budget 2027 − Budget 2026. Positivo = vamos prever gastar mais.</p>
+    </div>
+    <div class="kpis kpis-grandes" id="despKpis"></div>
+    <div class="grafs2 grafs-mensal">
+      <div class="cartao"><div class="graf graf-alto"><canvas id="gDesp"></canvas></div></div>
+      <div class="cartao"><div class="tabela-rolagem sem-limite" id="despTab"></div></div>
+    </div>
+    <div class="cartao insights" id="despIns"></div>
+  </section>
+
+  <!-- DESPESAS DETALHADAS -->
+  <section class="slide" data-titulo="Despesas por grupo">
+    <div class="slide-cab faixa">
+      <span class="tag">05 · Despesas por grupo</span>
+      <h2>Despesas detalhadas por item</h2>
+      <p class="nota">Passe o mouse nas barras para ver a legenda ao lado · clique para abrir o detalhe do item</p>
+    </div>
+    <div class="grafs2 grafs-painel">
+      <div class="cartao"><div class="graf graf-grupos"><canvas id="gDespGrupo"></canvas></div></div>
+      <div class="cartao painel" id="painelDesp"></div>
+    </div>
+    <div class="cartao descritivo"><h3>Descritivo dos valores</h3><div class="tabela-rolagem tabela-grande" id="tabDespGrupo"></div></div>
+  </section>
+
+  <!-- ATIVIDADES -->
+  <section class="slide" data-titulo="Atividades">
+    <div class="slide-cab faixa">
+      <span class="tag">06 · Atividades</span>
+      <h2>Atividades do budget</h2>
+      <p class="nota">Clique em uma atividade para ver o comparativo com 2026</p>
+    </div>
+    <div class="ativ-barra">
+      <div class="abas" role="tablist">
+        <button class="ativo" data-aba="desp">Despesas</button>
+        <button data-aba="rec">Receitas</button>
+      </div>
+      <input type="search" id="busca" placeholder="Buscar atividade… ex.: colônia, Gympass, festas" autocomplete="off">
+    </div>
+    <div class="ativ-grade" id="ativGrade"></div>
+  </section>
+
+  <!-- DESTAQUES -->
+  <section class="slide" data-titulo="Principais variações">
+    <div class="slide-cab faixa">
+      <span class="tag">07 · Destaques</span>
+      <h2>Principais variações de despesa em relação a 2026</h2>
+      <p class="nota">Itens com maior diferença entre o Budget 2027 e o Budget 2026</p>
+    </div>
+    <div class="grafs2">
+      <div class="cartao"><h3 class="ruim">Maiores aumentos</h3><div id="destRuim" class="lista-dest"></div></div>
+      <div class="cartao"><h3 class="bom">Maiores reduções</h3><div id="destBom" class="lista-dest"></div></div>
+    </div>
+  </section>
+
+  <!-- PONTOS DE ATENÇÃO -->
+  <section class="slide" data-titulo="Pontos de atenção">
+    <div class="slide-cab faixa">
+      <span class="tag">08 · Pontos de atenção</span>
+      <h2>Itens com risco de estouro em 2027</h2>
+      <p class="nota" id="atNota"></p>
+    </div>
+    <div class="kpis" id="atKpis"></div>
+    <div class="cartao"><div class="tabela-rolagem tabela-grande" id="atTab"></div></div>
+  </section>
+
+  <!-- ENCERRAMENTO -->
+  <section class="slide capa" data-titulo="Encerramento">
+    <div class="capa-brilho"></div>
+    <div class="capa-conteudo">
+      <img src="assets/img/logo-branco.png" alt="Associação Volvo" class="capa-logo">
+      <div class="capa-linha"></div>
+      <h1>Obrigado</h1>
+    </div>
+  </section>
+
+</main>
+
+<nav class="rodape" aria-label="Navegação de slides">
+  <button class="nav-btn" id="ant" aria-label="Slide anterior">‹</button>
+  <div class="pontos" id="pontos"></div>
+  <button class="nav-btn" id="prox" aria-label="Próximo slide">›</button>
+  <span class="contador" id="contador"></span>
+  <button class="btn-pdf" id="btnPdf" title="Baixar a apresentação em PDF" aria-label="Baixar PDF">
+    <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 3v12m0 0-4.5-4.5M12 15l4.5-4.5M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>
+    <span>PDF</span>
+  </button>
+</nav>
+
+<!-- MODAL DETALHE -->
+<div class="modal" id="modal" aria-hidden="true">
+  <div class="modal-caixa" role="dialog" aria-modal="true" aria-labelledby="mTitulo">
+    <div class="modal-cab">
+      <div>
+        <span class="tag" id="mGrupo"></span>
+        <h2 id="mTitulo"></h2>
+      </div>
+      <button class="icone fechar" id="mFechar" aria-label="Fechar">✕</button>
+    </div>
+    <div class="chips" id="mChips"></div>
+    <div class="kpis kpis-mini" id="mKpis"></div>
+    <div class="grafs2 grafs-modal">
+      <div class="cartao"><div class="graf"><canvas id="gModal"></canvas></div></div>
+      <div class="cartao" id="mInfo"></div>
+    </div>
+  </div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<script src="assets/data.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
