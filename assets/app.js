@@ -1,4 +1,4 @@
-/* Budget 2027 (prévia) — Associação Volvo
+/* Budget 2027 — Associação Volvo
    Lê assets/data.js (gerado por dados/gerar_dados.py a partir da planilha "previa Budget 2027.xlsx"
    e do Budget 2026) e monta a apresentação. */
 (function () {
@@ -181,7 +181,7 @@
     li.push(`<b>Club:</b> superávit previsto de <span class="pos">${curto(res(c))}</span> (${pct(res(c) / c.rec.v27)} da receita), contra ${curto(res26)} no Budget 2026. No realizado de 2026 (jan–${MESES[MF - 1]}) o Club acumula ${sinal(resR26)}${curto(resR26)}.`);
     li.push(`<b>Sociedade:</b> receita de ${curto(s.rec.v27)} para despesas de ${curto(s.desp.v27)} → <span class="neg">déficit de ${curto(-res(s))}</span>.` +
       (ppr ? ` Só o PPR soma ${curto(ppr.v27)} (${pct(ppr.v27 / s.desp.v27)} das despesas da Sociedade).` : ""));
-    li.push(`<b>Consolidado:</b> o superávit do Club ${res(a) < 0 ? "não cobre" : "cobre"} o déficit da Sociedade — resultado de <span class="${classe(res(a))}">${sinal(res(a))}${curto(res(a))}</span>. ${res(a) < 0 ? "É preciso indicar a fonte de cobertura (reserva, repasse adicional ou revisão de despesas) antes da aprovação." : ""}`);
+    li.push(`<b>Consolidado:</b> o superávit do Club ${res(a) < 0 ? "não cobre" : "cobre"} o déficit da Sociedade — resultado de <span class="${classe(res(a))}">${sinal(res(a))}${curto(res(a))}</span>. ${res(a) < 0 ? "A fonte de cobertura precisa estar definida (reserva, repasse adicional ou revisão de despesas)." : ""}`);
     document.getElementById("resIns").innerHTML = `<h3>Leitura do resultado</h3><ul>${li.map(x => `<li>${x}</li>`).join("")}</ul>`;
   }
 
@@ -599,6 +599,12 @@
 
   try { history.replaceState(null, "", location.pathname + location.search); } catch (e) {}
   window.irParaSlide = n => ir(n - 1);
+  // usado pelo tour narrado (assets/tour.js)
+  window.B27 = {
+    ir, abrirDetalhe, fecharDetalhe, curto, exato, pct, tot, todosItens, porId, MF,
+    slideAtual: () => idx,
+    setEnt(e) { const b = document.querySelector(`[data-ent="${e}"]`); if (b && ent !== e) b.click(); }
+  };
   ir(0);
   const iniciar = () => { renderTudo(); ir(idx); if (/[?&]pdf=1/.test(location.search)) prepararImpressao(); };
   (document.fonts && document.fonts.ready ? Promise.race([document.fonts.ready, new Promise(r => setTimeout(r, 2500))]) : Promise.resolve()).then(iniciar);
