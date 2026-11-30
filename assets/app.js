@@ -176,12 +176,12 @@
       </tbody></table>
       <p class="nota" style="margin-top:10px">A Sociedade não constava no Budget 2026; a comparação com 2026 é feita apenas para o Club.</p>`;
 
-    const ppr = todosItens.find(i => i.ent === "soc" && /ppr/i.test(i.nome));
+    const maioresSoc = todosItens.filter(i => i.ent === "soc" && i.tipo === "desp").sort((x, y) => y.v27 - x.v27).slice(0, 2);
     const li = [];
     li.push(`<b>Club:</b> superávit previsto de <span class="pos">${curto(res(c))}</span> (${pct(res(c) / c.rec.v27)} da receita), contra ${curto(res26)} no Budget 2026. No realizado de 2026 (jan–${MESES[MF - 1]}) o Club acumula ${sinal(resR26)}${curto(resR26)}.`);
     li.push(`<b>Sociedade:</b> receita de ${curto(s.rec.v27)} para despesas de ${curto(s.desp.v27)} → <span class="neg">déficit de ${curto(-res(s))}</span>.` +
-      (ppr ? ` Só o PPR soma ${curto(ppr.v27)} (${pct(ppr.v27 / s.desp.v27)} das despesas da Sociedade).` : ""));
-    li.push(`<b>Consolidado:</b> o superávit do Club ${res(a) < 0 ? "não cobre" : "cobre"} o déficit da Sociedade — resultado de <span class="${classe(res(a))}">${sinal(res(a))}${curto(res(a))}</span>. ${res(a) < 0 ? "A fonte de cobertura precisa estar definida (reserva, repasse adicional ou revisão de despesas)." : ""}`);
+      ` As maiores despesas são ${maioresSoc.map(i => `${esc(/^.[a-zà-ú]/.test(i.nome) ? i.nome.charAt(0).toLowerCase() + i.nome.slice(1) : i.nome)} (${curto(i.v27)})`).join(" e ")}.`);
+    li.push(`<b>Consolidado:</b> o superávit do Club ${res(a) < 0 ? "não cobre" : "cobre"} o déficit da Sociedade, com resultado de <span class="${classe(res(a))}">${sinal(res(a))}${curto(res(a))}</span>. ${res(a) < 0 ? "A fonte de cobertura precisa estar definida (reserva, repasse adicional ou revisão de despesas)." : ""}`);
     document.getElementById("resIns").innerHTML = `<h3>Leitura do resultado</h3><ul>${li.map(x => `<li>${x}</li>`).join("")}</ul>`;
   }
 

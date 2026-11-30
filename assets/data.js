@@ -856,14 +856,6 @@ window.BUDGET27 = {
      "novo": false
     },
     {
-     "nome": "Eventos comemorativos (Mulher, Páscoa, Mãe e Pai)",
-     "v27": 0,
-     "p26": 55014.12,
-     "r26": 0,
-     "premissa": null,
-     "sem27": true
-    },
-    {
      "nome": "Decoração",
      "v27": 0,
      "p26": 0,
@@ -1155,7 +1147,7 @@ window.BUDGET27 = {
     },
     {
      "nome": "PPR",
-     "v27": 1350000,
+     "v27": 135000,
      "p26": null,
      "r26": null,
      "premissa": null,

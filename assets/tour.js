@@ -25,7 +25,7 @@
       { slide: 0, txt: "A apresentação usa duas fontes de dados. A primeira é a planilha do Budget 2027, com as receitas e despesas do Club e da Sociedade. A segunda é o Painel Gerencial de 2026, com o previsto e o realizado de cada conta." },
       { slide: 0, txt: "Cada linha de 2027 foi ligada à conta equivalente de 2026. Assim dá para comparar item a item. Os totais foram conferidos com a planilha e batem exatamente." },
       { slide: 1, foco: "#resKpis", txt: `O primeiro slide é o resumo. Em 2027 estão previstos ${n.rec} de receitas e ${n.desp} de despesas, o que dá um ${n.deficit ? "déficit" : "superávit"} consolidado de ${n.res}.` },
-      { slide: 1, foco: "#resIns", txt: `A leitura do resultado explica o motivo: o Club tem superávit de ${n.resClub}, mas a Sociedade tem déficit de ${n.resSoc}, puxado principalmente pelo PPR.` },
+      { slide: 1, foco: "#resIns", txt: `A leitura do resultado explica a composição: o Club tem superávit de ${n.resClub} e a Sociedade tem déficit de ${n.resSoc}. ${n.deficit ? "O superávit do Club não é suficiente para cobrir esse déficit." : "O superávit do Club cobre o déficit da Sociedade."}` },
       { slide: 1, foco: ".topo .periodo", txt: "No topo fica o seletor de visão. Dá para ver o consolidado, só o Club ou só a Sociedade, e todos os slides se atualizam na hora." },
       { slide: 2, foco: "#recKpis", txt: `No slide de receitas, o Budget 2027 é comparado com o Budget 2026. As receitas do Club sobem ${n.varRec}.` },
       { slide: 2, foco: "#recIns", txt: "Logo abaixo ficam as premissas de cálculo, como as contribuições de 4.400 associados a 63 reais e 50 centavos por mês, além dos maiores aumentos e das linhas novas." },

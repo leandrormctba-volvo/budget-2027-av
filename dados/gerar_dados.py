@@ -30,7 +30,7 @@ for r in raw[2:]:
         r=sum((v[2 + 3 * i] or 0) for i in range(MESES_FECHADOS_2026)),
     )
 
-usados = set()
+usados = set()  # contas 2026 já ligadas a alguma linha de 2027
 
 
 def base(cods):
@@ -44,7 +44,20 @@ def base(cods):
 
 # ---------- Prévia 2027 ----------
 ws = openpyxl.load_workbook(xlsx, data_only=True).worksheets[0]
-val = lambda c: ws[c].value or 0
+
+# Correções informadas pela gestão (a planilha ainda traz o valor antigo)
+CORRECOES = {
+    "E30": 135000,  # PPR da Sociedade: o correto é R$ 135 mil (a planilha traz R$ 1.350.000)
+}
+# Contas de 2026 que não entram na comparação
+IGNORAR_2026 = {
+    # Em 2026 "Eventos comemorativos" englobava Dia da Mulher, Páscoa, Dia das Mães e Dia dos Pais.
+    # Em 2027 cada evento tem o seu próprio budget, então essa conta deixou de existir.
+    "2.5.7",
+}
+bruto = lambda c: ws[c].value or 0
+val = lambda c: CORRECOES.get(c, bruto(c))
+ajuste = lambda col: sum(v - bruto(c) for c, v in CORRECOES.items() if c.startswith(col))
 nome = lambda c: str(ws[c].value).strip()
 
 # grupo: (nome, [(célula nome, célula valor, códigos 2026 equivalentes, premissa)], [códigos 2026 sem linha em 2027])
@@ -88,7 +101,7 @@ CLUB_DESP = [
         (87, ["2.5.14"], None), (88, ["2.5.15"], None), (89, ["2.5.13"], None), (90, ["2.5.12"], None), (91, [], None),
         (92, ["2.5.16"], "Em 2026: “Eventos Especiais”"), (93, ["2.5.3", "2.5.4"], "Em 2026: Festa Julina + Festa das Crianças"),
         (94, ["2.5.8"], None)]),
-     ["2.5.7", "2.5.9"]),
+     ["2.5.9"]),
     ("Eventos Esportivos", linhas([
         (96, ["2.6.4"], None), (97, ["2.6.5"], None), (98, ["2.6.11"], None), (99, ["2.6.13"], None), (100, ["2.6.9"], None),
         (101, ["2.6.2"], None), (102, ["2.6.1"], None), (103, ["2.6.3"], None),
@@ -181,6 +194,8 @@ if outras:
         for c in outras]))
     usados.update(outras)
 
+usados.update(IGNORAR_2026)
+
 # ---------- conferências ----------
 folhas = [c for c in B26 if (c.count(".") == 2 or c == "6.1") and (B26[c]["p"] or B26[c]["r"]) and c not in usados]
 print("Itens de 2026 sem destino:", folhas or "nenhum")
@@ -196,8 +211,9 @@ print("Sociedade receita", tot("soc", "rec"), "planilha", val("E6"))
 print("Sociedade despesa", tot("soc", "desp"), "planilha", val("E17"))
 print("2026 previsto rec/desp", tot("club", "rec", "p26"), tot("club", "desp", "p26"))
 print("2026 realizado jan-out rec/desp", tot("club", "rec", "r26"), tot("club", "desp", "r26"))
-assert tot("club", "rec") == val("C6") and tot("club", "desp") == val("C17")
-assert tot("soc", "rec") == val("E6") and tot("soc", "desp") == val("E17")
+print("Correções aplicadas:", CORRECOES)
+assert tot("club", "rec") == bruto("C6") and tot("club", "desp") == bruto("C17") + ajuste("C")
+assert tot("soc", "rec") == bruto("E6") and tot("soc", "desp") == bruto("E17") + ajuste("E")
 
 js = "/* Gerado por dados/gerar_dados.py — não editar à mão */\nwindow.BUDGET27 = " + json.dumps(
     dict(mesesFechados2026=MESES_FECHADOS_2026, grupos=G), ensure_ascii=False, indent=1) + ";\n"
