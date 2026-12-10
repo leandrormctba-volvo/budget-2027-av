@@ -232,9 +232,16 @@ def cabecalho(pagina, subtitulo):
     ]
 
 
-def segmentacao(nome, ref, x, y, w, h, rotulo, lista=False):
+def segmentacao(nome, ref, x, y, w, h, rotulo, lista=False, padrao=None):
     obj = {"data": [{"properties": {"mode": TXT("Basic" if lista else "Dropdown")}}],
            "header": [{"properties": {"show": L("true"), "text": TXT(rotulo), "fontColor": COR(MARINHO_ESC)}}]}
+    if padrao:  # seleção única obrigatória, já com um valor escolhido
+        ent, prop = ref.split(".", 1)
+        obj["selection"] = [{"properties": {"strictSingleSelect": L("true")}}]
+        obj["general"] = [{"properties": {"filter": {"filter": {
+            "Version": 2, "From": [{"Name": ALIAS[ent], "Entity": ent, "Type": 0}],
+            "Where": [{"Condition": {"In": {"Expressions": [{"Column": {"Expression": {"SourceRef": {"Source": ALIAS[ent]}}, "Property": prop}}],
+                                            "Values": [[{"Literal": {"Value": f"'{padrao}'"}}]]}}}]}}}}]
     if lista:
         obj["general"] = [{"properties": {"orientation": L("1D")}}]
         obj["items"] = [{"properties": {"fontColor": COR(MARINHO_ESC)}}]
@@ -320,7 +327,7 @@ paginas = [
     pagina_tipo("Despesa", "Despesas"),
     pagina("Budget 2027 x 2026", cabecalho("Budget 2027 × 2026", "Comparação do orçamento aprovado com o Budget 2026 e com o realizado de 2026 (jan–out)") + [
         segmentacao("b-ent", "Itens.Entidade", 24, 88, 220, 62, "Entidade"),
-        segmentacao("b-tipo", "Itens.Tipo", 256, 88, 220, 62, "Receitas ou despesas"),
+        segmentacao("b-tipo", "Itens.Tipo", 256, 88, 220, 62, "Receitas ou despesas", padrao="Despesa"),
         cartao("b-c1", "Medidas.Budget 2026", 488, 88, 250, 62, "Budget 2026"),
         cartao("b-c2", "Medidas.Budget 2027", 750, 88, 250, 62, "Budget 2027"),
         cartao("b-c3", "Medidas.Variação vs 2026", 1012, 88, 244, 62, "Variação", destaque=True),
