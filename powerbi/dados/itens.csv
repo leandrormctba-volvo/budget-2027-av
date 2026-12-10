@@ -1,0 +1,139 @@
+ItemID;Entidade;Tipo;Grupo;Item;OrdemGrupo;OrdemItem;Budget2027;Budget2026;Realizado2026JanOut;Situacao;Premissa;Contas
+1;Club;Receita;Contribuições Mantenedoras;Contribuição empresas mantenedoras;1;1;3352800;3284446.34;2854615.63;;4.400 associados × R$ 63,50 × 12 meses;1.1.1, 1.1.2, 1.1.3, 1.1.4, 1.1.5, 1.1.6, 1.1.7
+2;Club;Receita;Contribuições Associados;Contribuições associados;2;1;3352800;3284446.32;2860595.11;;Mesmo valor da contribuição das empresas mantenedoras (4.400 × R$ 63,50 × 12 meses);1.2.1
+3;Club;Receita;Contribuições Associados;Contribuições sócios ouro;2;2;90720;65880;70201.14;;120 sócios ouro × R$ 63,00 × 12 meses;1.2.2
+4;Club;Receita;Locações;Locação de quadras;3;1;169000;161782.2;116450.1;;;1.4.1
+5;Club;Receita;Locações;Locação salão de festas (funcionários);3;2;168000;160662.6;150001.66;;;1.4.2
+6;Club;Receita;Locações;Locação churrasqueira;3;3;45000;0;;Linha nova em 2027;;
+7;Club;Receita;Locações;Locação de material esportivo;3;4;3500;3686.4;2988.75;;;1.4.4
+8;Club;Receita;Repasse Volvo do Brasil (VDB);Repasse Volvo do Brasil (VDB);4;1;2309000;2220000;1212506.17;;Em 2026: “Repasse Volvo do Brasil”;1.6.1
+9;Club;Receita;Outras receitas;Adiantamento Empório;5;1;0;43041.96;460;Sem valor em 2027;;1.12.10
+10;Club;Receita;Outras receitas;Adiantamento Baile do Horror;5;2;0;0;90;Sem valor em 2027;;1.12.51
+11;Club;Receita;Outras receitas;Receita de multas s/ reservas;5;3;0;0;12495;Sem valor em 2027;;1.3.1
+12;Club;Receita;Outras receitas;Evento Oliviking;5;4;0;0;18150;Sem valor em 2027;;1.3.2
+13;Club;Receita;Outras receitas;Eventos Sociais e Esportivos;5;5;0;0;540;Sem valor em 2027;;1.3.3
+14;Club;Receita;Outras receitas;Venda de Sucata;5;6;0;0;450;Sem valor em 2027;;1.5.1
+15;Club;Receita;Outras receitas;Venda de Produtos Institucionais;5;7;0;0;3206;Sem valor em 2027;;1.5.4
+16;Club;Receita;Outras receitas;Reembolso Projetos;5;8;0;0;154002.38;Sem valor em 2027;;1.8.2
+17;Club;Despesa;Despesas com Pessoal;Salários e ordenados;6;1;542000;585717.48;316883.06;;Em 2026: pagamento de salário + adiantamento;2.1.1, 2.1.3
+18;Club;Despesa;Despesas com Pessoal;13º salário;6;2;43000;41606.88;22414.58;;;2.1.5, 2.1.6
+19;Club;Despesa;Despesas com Pessoal;Assistência médica e odontológica;6;3;164000;157929.12;147520.8;;;2.1.9
+20;Club;Despesa;Despesas com Pessoal;Férias (1/3 constitucional);6;4;26500;25440.72;8871.71;;;2.1.11
+21;Club;Despesa;Despesas com Pessoal;FGTS;6;5;61000;58849.32;42590.11;;;2.1.13
+22;Club;Despesa;Despesas com Pessoal;INSS;6;6;264000;253928.76;154020.64;;;2.1.17
+23;Club;Despesa;Despesas com Pessoal;Alimentação;6;7;147000;141393.92;104800.0;;;2.1.23
+24;Club;Despesa;Despesas com Pessoal;Seguro de vida em grupo;6;8;2050;1967.4;1702.6;;;2.1.25
+25;Club;Despesa;Despesas com Pessoal;PIS s/ folha de pagamento;6;9;7500;7070.4;6726.97;;;2.1.21
+26;Club;Despesa;Despesas com Pessoal;VikingPrev;6;10;32000;30199.32;22744.07;;;2.1.27
+27;Club;Despesa;Despesas com Pessoal;PPR;6;11;222000;232355.28;182713.93;;;2.1.31
+28;Club;Despesa;Despesas com Pessoal;Transporte de funcionários;6;12;175000;168191.64;99784.41;;;2.1.35
+29;Club;Despesa;Despesas com Pessoal;IRRF Club;6;13;0;0;386337.7;Sem valor em 2027;;2.1.19
+30;Club;Despesa;Despesas com Pessoal;IRRF Memorial;6;14;0;0;7099.77;Sem valor em 2027;;2.1.20
+31;Club;Despesa;Despesas com Pessoal;Emprestimo Vikingprev;6;15;0;0;42942.51;Sem valor em 2027;;2.1.29
+32;Club;Despesa;Despesas com Pessoal;Fundação Solidariedade;6;16;0;0;3400.17;Sem valor em 2027;;2.1.30
+33;Club;Despesa;Despesas com Pessoal;Rescisões Trabalhistas Club;6;17;0;0;1407.2;Sem valor em 2027;;2.1.33
+34;Club;Despesa;Despesas com Ocupação;Biólogo;7;1;31500;30086.64;20562;;;2.2.9
+35;Club;Despesa;Despesas com Ocupação;Empresa de manutenção;7;2;560500;533657.52;429140.73;;;2.2.1
+36;Club;Despesa;Despesas com Ocupação;Limpeza de caixa d’água e controle de pragas;7;3;31000;29340.84;22783.8;;;2.2.10
+37;Club;Despesa;Despesas com Ocupação;Limpeza de fossa;7;4;23000;21600;16511.0;;;2.2.28
+38;Club;Despesa;Despesas com Ocupação;Limpeza e conservação;7;5;902000;858798.84;686680.12;;;2.2.8
+39;Club;Despesa;Despesas com Ocupação;Material de limpeza;7;6;64000;60720;47876.43;;;2.2.14
+40;Club;Despesa;Despesas com Ocupação;Manutenção Ar condicionado;7;7;29000;27324;30193.65;;;2.2.11
+41;Club;Despesa;Despesas com Ocupação;Coleta de lixo;7;8;64000;61126.92;47974.25;;;2.2.12
+42;Club;Despesa;Despesas com Ocupação;Manutenção de jardim;7;9;352000;373020.6;266891.78;;;2.2.7
+43;Club;Despesa;Despesas com Ocupação;Manutenção de máquinas e equipamentos;7;10;47000;45000;27329.7;;;2.2.3
+44;Club;Despesa;Despesas com Ocupação;Manutenção de quadras;7;11;105000;100000;72460.56;;;2.2.4
+45;Club;Despesa;Despesas com Ocupação;Manutenção de veículos;7;12;11000;8858.28;10948.87;;;2.2.5
+46;Club;Despesa;Despesas com Ocupação;Manutenção de viveiro e lago;7;13;14000;13447.92;49820.39;;;2.2.6
+47;Club;Despesa;Despesas com Ocupação;Manutenção Vidros Churrasqueira;7;14;15000;14056.08;9325;;;2.2.13
+48;Club;Despesa;Despesas com Ocupação;Manutenções e pequenas obras;7;15;600000;550000;558458.29;;;2.2.2
+49;Club;Despesa;Despesas com Ocupação;Manutenção - Poço;7;16;0;0;16030;Sem valor em 2027;;2.12.2
+50;Club;Despesa;Despesas Operacionais;Almoxarifado;8;1;137000;132034.08;103787.32;;;2.4.3
+51;Club;Despesa;Despesas Operacionais;Academia/ginástica;8;2;212500;184868.64;77787.5;;;2.4.27
+52;Club;Despesa;Despesas Operacionais;Água;8;3;9000;8875.68;14811.55;;;2.4.1
+53;Club;Despesa;Despesas Operacionais;Anuidades;8;4;3000;2689.56;1848.41;;;2.4.4
+54;Club;Despesa;Despesas Operacionais;Assinatura de TV;8;5;17000;16137.48;9420.18;;;2.4.2
+55;Club;Despesa;Despesas Operacionais;Bens imobilizados;8;6;105000;108357.36;41497.73;;;2.4.35
+56;Club;Despesa;Despesas Operacionais;Cartório;8;7;2000;2017.2;0;;;2.4.5
+57;Club;Despesa;Despesas Operacionais;Clube Gazeta;8;8;76000;92000.04;53487;;;2.4.19
+58;Club;Despesa;Despesas Operacionais;Combustíveis/lubrificantes;8;9;6000;5562.6;6696.72;;;2.4.6
+59;Club;Despesa;Despesas Operacionais;Comunicação/divulgação;8;10;62500;60000;42876.83;;;2.4.7
+60;Club;Despesa;Despesas Operacionais;Consultores e terceiros;8;11;8000;8000.04;1528.25;;;2.4.72
+61;Club;Despesa;Despesas Operacionais;Copa, cozinha e gêneros alimentícios;8;12;7000;6723.96;6497.06;;;2.4.8
+62;Club;Despesa;Despesas Operacionais;Cursos;8;13;20000;25006.44;15938;;;2.4.9
+63;Club;Despesa;Despesas Operacionais;Controle de pesca;8;14;15000;14400;9210;;Em 2026: “Pescaria” (contas transitórias);2.7.1
+64;Club;Despesa;Despesas Operacionais;Estacionamento;8;15;700;672.36;50;;;2.4.10
+65;Club;Despesa;Despesas Operacionais;Fretes;8;16;1500;1344.84;181.53;;;2.4.11
+66;Club;Despesa;Despesas Operacionais;Gás;8;17;75000;72000;66030.24;;;2.4.13
+67;Club;Despesa;Despesas Operacionais;Gympass;8;18;216000;201718.68;168072.84;;;2.4.20
+68;Club;Despesa;Despesas Operacionais;Honorários contábeis;8;19;353000;336336.96;269801.34;;;2.4.12
+69;Club;Despesa;Despesas Operacionais;Informática;8;20;347000;334018.8;225163.85;;;2.4.14
+70;Club;Despesa;Despesas Operacionais;Internet;8;21;42000;40264.92;9900.09;;;2.4.16
+71;Club;Despesa;Despesas Operacionais;Lanches e refeições;8;22;115000;119502.96;46704.48;;;2.4.17
+72;Club;Despesa;Despesas Operacionais;Locação de Máquinas e equipamentos;8;23;91000;75628.08;90586.7;;;2.4.18
+73;Club;Despesa;Despesas Operacionais;Material expediente;8;24;10000;9413.52;4187.98;;;2.4.21
+74;Club;Despesa;Despesas Operacionais;Motoboy;8;25;7000;6723.96;0;;;2.4.22
+75;Club;Despesa;Despesas Operacionais;Gestão de eventos corporativos;8;26;40000;38274.96;34130;;Em 2026: “Controle de Reservas Corporativas”;2.4.74
+76;Club;Despesa;Despesas Operacionais;Revistas;8;27;103000;98853.36;99850;;;2.4.29
+77;Club;Despesa;Despesas Operacionais;Controle de eventos - churrasqueiras;8;28;263000;253065.21;234785;;;2.4.24
+78;Club;Despesa;Despesas Operacionais;Monitoramento - câmeras e GPS;8;29;25000;24000;21494.06;;;2.4.78
+79;Club;Despesa;Despesas Operacionais;Portaria e vigilância;8;30;425000;424991.4;294953.86;;;2.4.23
+80;Club;Despesa;Despesas Operacionais;Seguro AV;8;31;33500;32274.96;14227.53;;;2.4.25
+81;Club;Despesa;Despesas Operacionais;Taxas e registros;8;32;5500;5379.12;185;;;2.4.26
+82;Club;Despesa;Despesas Operacionais;Advogado;8;33;0;0;138794.52;Sem valor em 2027;;2.4.75
+83;Club;Despesa;Despesas Operacionais;Despesas Emporio;8;34;0;0;8939.8;Sem valor em 2027;;2.4.30
+84;Club;Despesa;Despesas Operacionais;Confraternização;8;35;0;0;8897.16;Sem valor em 2027;;2.4.36
+85;Club;Despesa;Despesas Operacionais;Estornos Salões /Quadras/ Atividades;8;36;0;0;1785;Sem valor em 2027;;2.4.79
+86;Club;Despesa;Despesas Operacionais;Produtos Institucionais;8;37;0;0;6763;Sem valor em 2027;;2.11.4
+87;Club;Despesa;Eventos Sociais;Bailes;9;1;53000;51135.36;32468.96;;;2.5.10
+88;Club;Despesa;Eventos Sociais;Bandas;9;2;100000;96157.32;26400;;;2.5.1
+89;Club;Despesa;Eventos Sociais;Colônia de férias;9;3;260000;186036;188944.97;;;2.5.2
+90;Club;Despesa;Eventos Sociais;Cursos e oficinas;9;4;7000;6540.48;4732.09;;;2.5.5
+91;Club;Despesa;Eventos Sociais;Encontro de carros antigos;9;5;38000;36261.24;14717;;;2.5.6
+92;Club;Despesa;Eventos Sociais;Páscoa;9;6;18000;13753.44;15244.45;;;2.5.14
+93;Club;Despesa;Eventos Sociais;Dia das mulheres;9;7;12000;13753.44;10107.3;;;2.5.15
+94;Club;Despesa;Eventos Sociais;Dia das mães;9;8;18000;13753.44;26609.16;;;2.5.13
+95;Club;Despesa;Eventos Sociais;Dia dos pais;9;9;18000;13753.44;11760.07;;;2.5.12
+96;Club;Despesa;Eventos Sociais;Natal;9;10;20000;0;;Linha nova em 2027;;
+97;Club;Despesa;Eventos Sociais;Evento extra;9;11;12000;0;0;;Em 2026: “Eventos Especiais”;2.5.16
+98;Club;Despesa;Eventos Sociais;Festas;9;12;300000;215701.2;226464.24;;Em 2026: Festa Julina + Festa das Crianças;2.5.3, 2.5.4
+99;Club;Despesa;Eventos Sociais;Monitores de lazer e Emirena;9;13;112000;106920;76619.97;;;2.5.8
+100;Club;Despesa;Eventos Sociais;Decoração;9;14;0;0;6308.98;Sem valor em 2027;;2.5.9
+101;Club;Despesa;Eventos Esportivos;Arbitragem;10;1;36000;34475.52;22978;;;2.6.4
+102;Club;Despesa;Eventos Esportivos;Corridas;10;2;8500;8068.8;7658.33;;;2.6.5
+103;Club;Despesa;Eventos Esportivos;Escolinha de futebol (professor/torneios);10;3;24000;23228.16;12349.02;;;2.6.11
+104;Club;Despesa;Eventos Esportivos;Festival esportivo;10;4;15500;14792.76;0;;;2.6.13
+105;Club;Despesa;Eventos Esportivos;Lavagem de material;10;5;22000;21338.88;2104.35;;;2.6.9
+106;Club;Despesa;Eventos Esportivos;Material esportivo;10;6;38500;37065.12;22310.1;;;2.6.2
+107;Club;Despesa;Eventos Esportivos;Monitores esportivos;10;7;23000;22015.8;4005;;;2.6.1
+108;Club;Despesa;Eventos Esportivos;Premiações;10;8;37500;35893.92;33154.94;;;2.6.3
+109;Club;Despesa;Eventos Esportivos;Equipes representativas;10;9;83000;80000.04;32138.23;;Em 2026 a linha equivalente era “SESI” (correspondência aproximada);2.6.8
+110;Club;Despesa;Eventos Esportivos;Uniformes;10;10;43000;41352.48;18238.05;;;2.6.7
+111;Club;Despesa;Eventos Esportivos;Oliviking;10;11;0;0;19050.71;Sem valor em 2027;;2.6.10
+112;Club;Despesa;Eventos Esportivos;Eventos Esportivos;10;12;0;0;2653.26;Sem valor em 2027;;2.6.6
+113;Club;Despesa;Despesas Tributárias;Impostos e taxas municipais;11;1;6000;0;0;;;2.9.1
+114;Club;Despesa;Despesas Tributárias;Impostos e taxas estaduais;11;2;6000;11706.72;0;;;2.9.2
+115;Club;Despesa;Despesas Financeiras;Juros pagos ou incorridos;12;1;3000;1080;1380.18;;;2.10.1
+116;Club;Despesa;Despesas Financeiras;Despesas bancárias;12;2;6000;2400;2596.26;;;2.10.2
+117;Club;Despesa;Despesas Financeiras;IOF;12;3;0;714.12;80.82;;;2.10.3
+118;Club;Despesa;Despesas Financeiras;Cofins s/ outras receitas;12;4;0;0;104683.31;;;2.10.11
+119;Club;Despesa;Despesas Extraordinárias;Despesas extraordinárias;13;1;0;150000;128375;;;6.1
+120;Sociedade;Receita;Contribuição Volvo;Contribuição Volvo;14;1;1051000;;;;Contribuição da Volvo para a Sociedade (conta 11410);
+121;Sociedade;Despesa;Despesas com Pessoal;Salários e ordenados;6;1;417500;;;;;
+122;Sociedade;Despesa;Despesas com Pessoal;13º salário;6;2;42000;;;;;
+123;Sociedade;Despesa;Despesas com Pessoal;Assistência médica e odontológica;6;3;67000;;;;;
+124;Sociedade;Despesa;Despesas com Pessoal;Férias (1/3 constitucional);6;4;14000;;;;;
+125;Sociedade;Despesa;Despesas com Pessoal;FGTS;6;5;31000;;;;;
+126;Sociedade;Despesa;Despesas com Pessoal;INSS;6;6;98500;;;;;
+127;Sociedade;Despesa;Despesas com Pessoal;Alimentação;6;7;51000;;;;;
+128;Sociedade;Despesa;Despesas com Pessoal;Seguro de vida em grupo;6;8;1000;;;;;
+129;Sociedade;Despesa;Despesas com Pessoal;PIS s/ folha de pagamento;6;9;4000;;;;;
+130;Sociedade;Despesa;Despesas com Pessoal;VikingPrev;6;10;25000;;;;;
+131;Sociedade;Despesa;Despesas com Pessoal;PPR;6;11;135000;;;;;
+132;Sociedade;Despesa;Despesas com Pessoal;Transporte de funcionários;6;12;6000;;;;;
+133;Sociedade;Despesa;Projetos e Manutenção Ambiental;Manutenção Casa Verde;15;1;120000;;;;;
+134;Sociedade;Despesa;Projetos e Manutenção Ambiental;Manutenção trilha;15;2;50000;;;;;
+135;Sociedade;Despesa;Projetos e Manutenção Ambiental;Projeto de Educação ambiental;15;3;100000;;;;;
+136;Sociedade;Despesa;Projetos e Manutenção Ambiental;Projetos especiais;15;4;125000;;;;;
+137;Club;Receita;Não orçado;Outras receitas não orçadas;999;1;0;;;Contas do painel sem linha no budget;;
+138;Club;Despesa;Não orçado;Outras despesas não orçadas;999;1;0;;;Contas do painel sem linha no budget;;

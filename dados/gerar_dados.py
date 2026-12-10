@@ -20,7 +20,7 @@ t = open(d26path, encoding="utf-8-sig").read()
 raw = json.loads(t[t.index("["):].rstrip().rstrip(";"))
 B26 = {}
 for r in raw[2:]:
-    v = r["value"]
+    v = r["value"] if isinstance(r, dict) else r
     m = re.match(r"^([\d.]+)\s*-\s*(.*)$", str(v[0]).strip())
     if not m:
         continue
@@ -174,11 +174,11 @@ def montar(ent, tipo, defs):
             if not v and not p and not r:
                 continue
             lst.append(dict(nome=limpa(nome(cn)), v27=v, p26=p, r26=r, premissa=prem,
-                            novo=(ent == "club" and not cods)))
+                            novo=(ent == "club" and not cods), contas=cods))
         for c in extras:
             p, r = base([c])
             if p or r:
-                lst.append(dict(nome=B26[c]["nome"], v27=0, p26=p, r26=r, premissa=None, sem27=True))
+                lst.append(dict(nome=B26[c]["nome"], v27=0, p26=p, r26=r, premissa=None, sem27=True, contas=[c]))
         grupos.append(dict(ent=ent, tipo=tipo, nome=gnome, itens=lst))
     return grupos
 
@@ -190,7 +190,7 @@ G = montar("club", "rec", [(g[0], g[1], []) for g in CLUB_REC]) + montar("club",
 outras = [c for c in B26 if c.startswith("1.") and c.count(".") == 2 and c not in usados and (B26[c]["p"] or B26[c]["r"])]
 if outras:
     G.insert(4, dict(ent="club", tipo="rec", nome="Outras receitas", itens=[
-        dict(nome=B26[c]["nome"], v27=0, p26=round(B26[c]["p"], 2), r26=round(B26[c]["r"], 2), premissa=None, sem27=True)
+        dict(nome=B26[c]["nome"], v27=0, p26=round(B26[c]["p"], 2), r26=round(B26[c]["r"], 2), premissa=None, sem27=True, contas=[c])
         for c in outras]))
     usados.update(outras)
 

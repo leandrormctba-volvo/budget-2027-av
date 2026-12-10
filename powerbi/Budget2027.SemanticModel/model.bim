@@ -1,0 +1,461 @@
+{
+  "name": "Budget2027",
+  "compatibilityLevel": 1567,
+  "model": {
+    "culture": "pt-BR",
+    "dataAccessOptions": {
+      "legacyRedirects": true,
+      "returnErrorValuesAsNull": true
+    },
+    "defaultPowerBIDataSourceVersion": "powerBI_V3",
+    "sourceQueryCulture": "pt-BR",
+    "tables": [
+      {
+        "name": "Itens",
+        "columns": [
+          {
+            "name": "ItemID",
+            "dataType": "int64",
+            "sourceColumn": "ItemID",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "Entidade",
+            "dataType": "string",
+            "sourceColumn": "Entidade",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Tipo",
+            "dataType": "string",
+            "sourceColumn": "Tipo",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Grupo",
+            "dataType": "string",
+            "sourceColumn": "Grupo",
+            "summarizeBy": "none",
+            "sortByColumn": "OrdemGrupo"
+          },
+          {
+            "name": "Item",
+            "dataType": "string",
+            "sourceColumn": "Item",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "OrdemGrupo",
+            "dataType": "int64",
+            "sourceColumn": "OrdemGrupo",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "OrdemItem",
+            "dataType": "int64",
+            "sourceColumn": "OrdemItem",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "Budget2027",
+            "dataType": "double",
+            "sourceColumn": "Budget2027",
+            "summarizeBy": "none",
+            "formatString": "\"R$\" #,##0;-\"R$\" #,##0;\"R$\" 0",
+            "isHidden": true
+          },
+          {
+            "name": "Budget2026",
+            "dataType": "double",
+            "sourceColumn": "Budget2026",
+            "summarizeBy": "none",
+            "formatString": "\"R$\" #,##0;-\"R$\" #,##0;\"R$\" 0",
+            "isHidden": true
+          },
+          {
+            "name": "Realizado2026JanOut",
+            "dataType": "double",
+            "sourceColumn": "Realizado2026JanOut",
+            "summarizeBy": "none",
+            "formatString": "\"R$\" #,##0;-\"R$\" #,##0;\"R$\" 0",
+            "isHidden": true
+          },
+          {
+            "name": "Situacao",
+            "dataType": "string",
+            "sourceColumn": "Situacao",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Premissa",
+            "dataType": "string",
+            "sourceColumn": "Premissa",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Contas",
+            "dataType": "string",
+            "sourceColumn": "Contas",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Itens",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Fonte = Csv.Document(File.Contents(PastaDados & \"itens.csv\"), [Delimiter=\";\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Cabecalho = Table.PromoteHeaders(Fonte, [PromoteAllScalars=true]),",
+                "    SemVazios = Table.ReplaceValue(Cabecalho, \"\", null, Replacer.ReplaceValue, {\"Budget2026\", \"Realizado2026JanOut\"}),",
+                "    Tipos = Table.TransformColumnTypes(SemVazios, {{\"ItemID\", Int64.Type}, {\"Entidade\", type text}, {\"Tipo\", type text}, {\"Grupo\", type text}, {\"Item\", type text}, {\"OrdemGrupo\", Int64.Type}, {\"OrdemItem\", Int64.Type}, {\"Budget2027\", type number}, {\"Budget2026\", type number}, {\"Realizado2026JanOut\", type number}, {\"Situacao\", type text}, {\"Premissa\", type text}, {\"Contas\", type text}}, \"en-US\")",
+                "in",
+                "    Tipos"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "Mensal",
+        "columns": [
+          {
+            "name": "ItemID",
+            "dataType": "int64",
+            "sourceColumn": "ItemID",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "Mes",
+            "dataType": "int64",
+            "sourceColumn": "Mes",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "Previsto2027",
+            "dataType": "double",
+            "sourceColumn": "Previsto2027",
+            "summarizeBy": "none",
+            "formatString": "\"R$\" #,##0;-\"R$\" #,##0;\"R$\" 0",
+            "isHidden": true
+          },
+          {
+            "name": "Realizado2027",
+            "dataType": "double",
+            "sourceColumn": "Realizado2027",
+            "summarizeBy": "none",
+            "formatString": "\"R$\" #,##0;-\"R$\" #,##0;\"R$\" 0",
+            "isHidden": true
+          },
+          {
+            "name": "Realizado2026",
+            "dataType": "double",
+            "sourceColumn": "Realizado2026",
+            "summarizeBy": "none",
+            "formatString": "\"R$\" #,##0;-\"R$\" #,##0;\"R$\" 0",
+            "isHidden": true
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Mensal",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Fonte = Csv.Document(File.Contents(PastaDados & \"mensal.csv\"), [Delimiter=\";\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Cabecalho = Table.PromoteHeaders(Fonte, [PromoteAllScalars=true]),",
+                "    SemVazios = Table.ReplaceValue(Cabecalho, \"\", null, Replacer.ReplaceValue, {\"Realizado2027\", \"Realizado2026\"}),",
+                "    Tipos = Table.TransformColumnTypes(SemVazios, {{\"ItemID\", Int64.Type}, {\"Mes\", Int64.Type}, {\"Previsto2027\", type number}, {\"Realizado2027\", type number}, {\"Realizado2026\", type number}}, \"en-US\")",
+                "in",
+                "    Tipos"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "Meses",
+        "columns": [
+          {
+            "name": "Mes",
+            "dataType": "int64",
+            "sourceColumn": "Mes",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "MesNome",
+            "dataType": "string",
+            "sourceColumn": "MesNome",
+            "summarizeBy": "none",
+            "sortByColumn": "Mes"
+          },
+          {
+            "name": "MesAbrev",
+            "dataType": "string",
+            "sourceColumn": "MesAbrev",
+            "summarizeBy": "none",
+            "sortByColumn": "Mes"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Meses",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Nomes = {\"Janeiro\", \"Fevereiro\", \"Março\", \"Abril\", \"Maio\", \"Junho\", \"Julho\", \"Agosto\", \"Setembro\", \"Outubro\", \"Novembro\", \"Dezembro\"},",
+                "    Fonte = Table.FromRecords(List.Transform({1..12}, each [Mes = _, MesNome = Nomes{_ - 1}, MesAbrev = Text.Start(Nomes{_ - 1}, 3)])),",
+                "    Tipos = Table.TransformColumnTypes(Fonte, {{\"Mes\", Int64.Type}, {\"MesNome\", type text}, {\"MesAbrev\", type text}})",
+                "in",
+                "    Tipos"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "Medidas",
+        "columns": [
+          {
+            "name": "Medidas",
+            "dataType": "string",
+            "sourceColumn": "Medidas",
+            "isHidden": true,
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Medidas",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Fonte = #table(type table [Medidas = text], {})",
+                "in",
+                "    Fonte"
+              ]
+            }
+          }
+        ],
+        "measures": [
+          {
+            "name": "Budget 2027",
+            "expression": "SUM ( Itens[Budget2027] )",
+            "displayFolder": "1 Budget",
+            "formatString": "\"R$\" #,##0;-\"R$\" #,##0;\"R$\" 0"
+          },
+          {
+            "name": "Budget 2026",
+            "expression": "SUM ( Itens[Budget2026] )",
+            "displayFolder": "1 Budget",
+            "formatString": "\"R$\" #,##0;-\"R$\" #,##0;\"R$\" 0"
+          },
+          {
+            "name": "Realizado 2026 jan-out",
+            "expression": "SUM ( Itens[Realizado2026JanOut] )",
+            "displayFolder": "1 Budget",
+            "formatString": "\"R$\" #,##0;-\"R$\" #,##0;\"R$\" 0"
+          },
+          {
+            "name": "Variação vs 2026",
+            "expression": "SUMX ( FILTER ( Itens, NOT ISBLANK ( Itens[Budget2026] ) ), Itens[Budget2027] - Itens[Budget2026] )",
+            "displayFolder": "1 Budget",
+            "formatString": "\"R$\" #,##0;-\"R$\" #,##0;\"R$\" 0"
+          },
+          {
+            "name": "Variação % vs 2026",
+            "expression": "DIVIDE ( [Variação vs 2026], [Budget 2026] )",
+            "displayFolder": "1 Budget",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "Receitas Budget 2027",
+            "expression": "CALCULATE ( [Budget 2027], Itens[Tipo] = \"Receita\" )",
+            "displayFolder": "1 Budget",
+            "formatString": "\"R$\" #,##0;-\"R$\" #,##0;\"R$\" 0"
+          },
+          {
+            "name": "Despesas Budget 2027",
+            "expression": "CALCULATE ( [Budget 2027], Itens[Tipo] = \"Despesa\" )",
+            "displayFolder": "1 Budget",
+            "formatString": "\"R$\" #,##0;-\"R$\" #,##0;\"R$\" 0"
+          },
+          {
+            "name": "Resultado Budget 2027",
+            "expression": "[Receitas Budget 2027] - [Despesas Budget 2027]",
+            "displayFolder": "1 Budget",
+            "formatString": "\"R$\" #,##0;-\"R$\" #,##0;\"R$\" 0"
+          },
+          {
+            "name": "Resultado Budget 2026",
+            "expression": "CALCULATE ( [Budget 2026], Itens[Tipo] = \"Receita\" ) - CALCULATE ( [Budget 2026], Itens[Tipo] = \"Despesa\" )",
+            "displayFolder": "1 Budget",
+            "formatString": "\"R$\" #,##0;-\"R$\" #,##0;\"R$\" 0"
+          },
+          {
+            "name": "Previsto 2027",
+            "expression": "SUM ( Mensal[Previsto2027] )",
+            "displayFolder": "2 Mês a mês",
+            "formatString": "\"R$\" #,##0;-\"R$\" #,##0;\"R$\" 0"
+          },
+          {
+            "name": "Realizado 2027",
+            "expression": "SUM ( Mensal[Realizado2027] )",
+            "displayFolder": "2 Mês a mês",
+            "formatString": "\"R$\" #,##0;-\"R$\" #,##0;\"R$\" 0"
+          },
+          {
+            "name": "Realizado 2026",
+            "expression": "SUM ( Mensal[Realizado2026] )",
+            "displayFolder": "2 Mês a mês",
+            "formatString": "\"R$\" #,##0;-\"R$\" #,##0;\"R$\" 0"
+          },
+          {
+            "name": "Meses fechados",
+            "expression": "COALESCE ( CALCULATE ( MAX ( Mensal[Mes] ), REMOVEFILTERS (), NOT ISBLANK ( Mensal[Realizado2027] ) ), 0 )",
+            "displayFolder": "2 Mês a mês",
+            "formatString": "0"
+          },
+          {
+            "name": "Previsto acumulado",
+            "expression": "VAR u = [Meses fechados] RETURN CALCULATE ( [Previsto 2027], KEEPFILTERS ( Meses[Mes] <= u ) )",
+            "displayFolder": "2 Mês a mês",
+            "formatString": "\"R$\" #,##0;-\"R$\" #,##0;\"R$\" 0"
+          },
+          {
+            "name": "Realizado acumulado",
+            "expression": "VAR u = [Meses fechados] RETURN CALCULATE ( [Realizado 2027], KEEPFILTERS ( Meses[Mes] <= u ) )",
+            "displayFolder": "2 Mês a mês",
+            "formatString": "\"R$\" #,##0;-\"R$\" #,##0;\"R$\" 0"
+          },
+          {
+            "name": "Saldo acumulado",
+            "expression": "SUMX ( VALUES ( Itens[Tipo] ), VAR p = [Previsto acumulado] VAR r = [Realizado acumulado] RETURN IF ( Itens[Tipo] = \"Receita\", r - p, p - r ) )",
+            "displayFolder": "2 Mês a mês",
+            "formatString": "\"R$\" #,##0;-\"R$\" #,##0;\"R$\" 0"
+          },
+          {
+            "name": "% Execução",
+            "expression": "DIVIDE ( [Realizado acumulado], [Previsto acumulado] )",
+            "displayFolder": "2 Mês a mês",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "% do Budget anual",
+            "expression": "DIVIDE ( [Realizado 2027], [Budget 2027] )",
+            "displayFolder": "2 Mês a mês",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "Receitas Previsto 2027",
+            "expression": "CALCULATE ( [Previsto 2027], Itens[Tipo] = \"Receita\" )",
+            "displayFolder": "2 Mês a mês",
+            "formatString": "\"R$\" #,##0;-\"R$\" #,##0;\"R$\" 0"
+          },
+          {
+            "name": "Despesas Previsto 2027",
+            "expression": "CALCULATE ( [Previsto 2027], Itens[Tipo] = \"Despesa\" )",
+            "displayFolder": "2 Mês a mês",
+            "formatString": "\"R$\" #,##0;-\"R$\" #,##0;\"R$\" 0"
+          },
+          {
+            "name": "Receitas Realizado 2027",
+            "expression": "CALCULATE ( [Realizado 2027], Itens[Tipo] = \"Receita\" )",
+            "displayFolder": "2 Mês a mês",
+            "formatString": "\"R$\" #,##0;-\"R$\" #,##0;\"R$\" 0"
+          },
+          {
+            "name": "Despesas Realizado 2027",
+            "expression": "CALCULATE ( [Realizado 2027], Itens[Tipo] = \"Despesa\" )",
+            "displayFolder": "2 Mês a mês",
+            "formatString": "\"R$\" #,##0;-\"R$\" #,##0;\"R$\" 0"
+          },
+          {
+            "name": "Despesas Realizado 2026",
+            "expression": "CALCULATE ( [Realizado 2026], Itens[Tipo] = \"Despesa\" )",
+            "displayFolder": "2 Mês a mês",
+            "formatString": "\"R$\" #,##0;-\"R$\" #,##0;\"R$\" 0"
+          },
+          {
+            "name": "Resultado Realizado 2027",
+            "expression": "[Receitas Realizado 2027] - [Despesas Realizado 2027]",
+            "displayFolder": "2 Mês a mês",
+            "formatString": "\"R$\" #,##0;-\"R$\" #,##0;\"R$\" 0"
+          },
+          {
+            "name": "Projeção 2027",
+            "expression": "VAR u = [Meses fechados] RETURN IF ( u > 0, DIVIDE ( [Realizado acumulado], u ) * 12 )",
+            "displayFolder": "3 Atenção",
+            "formatString": "\"R$\" #,##0;-\"R$\" #,##0;\"R$\" 0"
+          },
+          {
+            "name": "Diferença projeção x budget",
+            "expression": "SUMX ( VALUES ( Itens[Tipo] ), VAR pr = [Projeção 2027] VAR b = [Budget 2027] RETURN IF ( NOT ISBLANK ( pr ), IF ( Itens[Tipo] = \"Despesa\", pr - b, b - pr ) ) )",
+            "displayFolder": "3 Atenção",
+            "formatString": "\"R$\" #,##0;-\"R$\" #,##0;\"R$\" 0"
+          },
+          {
+            "name": "Situação do período",
+            "expression": "VAR u = [Meses fechados] RETURN IF ( u = 0, \"Ainda sem realizado de 2027\", \"Realizado 2027 até \" & LOOKUPVALUE ( Meses[MesNome], Meses[Mes], u ) )",
+            "displayFolder": "3 Atenção"
+          }
+        ]
+      }
+    ],
+    "relationships": [
+      {
+        "name": "294ddefc-08bb-56a6-8b11-c1380883ea22",
+        "fromTable": "Mensal",
+        "fromColumn": "ItemID",
+        "toTable": "Itens",
+        "toColumn": "ItemID"
+      },
+      {
+        "name": "a2d2ef9b-ec19-53c2-b4a5-71a0ef20350b",
+        "fromTable": "Mensal",
+        "fromColumn": "Mes",
+        "toTable": "Meses",
+        "toColumn": "Mes"
+      }
+    ],
+    "expressions": [
+      {
+        "name": "PastaDados",
+        "kind": "m",
+        "expression": [
+          "\"C:\\Users\\a029404\\OneDrive - Volvo Group\\Projeto Git\\budget-2027-av\\powerbi\\dados\\\" meta [IsParameterQuery=true, Type=\"Text\", IsParameterQueryRequired=true]"
+        ],
+        "annotations": [
+          {
+            "name": "PBI_ResultType",
+            "value": "Text"
+          }
+        ]
+      }
+    ],
+    "annotations": [
+      {
+        "name": "__PBI_TimeIntelligenceEnabled",
+        "value": "0"
+      },
+      {
+        "name": "PBI_QueryOrder",
+        "value": "[\"PastaDados\", \"Itens\", \"Mensal\", \"Meses\", \"Medidas\"]"
+      }
+    ]
+  }
+}

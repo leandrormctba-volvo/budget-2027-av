@@ -1,0 +1,536 @@
+{
+  "config": "{\"version\": \"5.43\", \"themeCollection\": {\"customTheme\": {\"name\": \"Budget2027Tema.json\", \"version\": \"5.43\", \"type\": 1}}, \"activeSectionIndex\": 0, \"defaultDrillFilterOtherVisuals\": true, \"linguisticSchemaSyncVersion\": 0, \"settings\": {\"useNewFilterPaneExperience\": true, \"allowChangeFilterTypes\": true, \"useStylableVisualContainerHeader\": true, \"exportDataMode\": 1}}",
+  "layoutOptimization": 0,
+  "resourcePackages": [
+    {
+      "resourcePackage": {
+        "name": "RegisteredResources",
+        "type": 1,
+        "disabled": false,
+        "items": [
+          {
+            "type": 202,
+            "path": "Budget2027Tema.json",
+            "name": "Budget2027Tema.json"
+          }
+        ]
+      }
+    }
+  ],
+  "sections": [
+    {
+      "name": "Paginae7d26f2ee32",
+      "displayName": "Resumo",
+      "displayOption": 1,
+      "height": 720,
+      "width": 1280,
+      "config": "{\"objects\": {\"background\": [{\"properties\": {\"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#F3F5F9'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}]}}",
+      "filters": "[]",
+      "visualContainers": [
+        {
+          "x": 0,
+          "y": 0,
+          "z": 1000,
+          "width": 1280,
+          "height": 70,
+          "config": "{\"name\": \"6b5dbf56f8f75e36a\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 0, \"y\": 0, \"z\": 1000, \"width\": 1280, \"height\": 70}}], \"singleVisual\": {\"visualType\": \"textbox\", \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {\"paragraphs\": [{\"textRuns\": [{\"value\": \"Budget 2027 · Resumo\", \"textStyle\": {\"fontWeight\": \"bold\", \"fontSize\": \"20pt\", \"color\": \"#FFFFFF\", \"fontFamily\": \"Segoe UI\"}}]}, {\"textRuns\": [{\"value\": \"Associação Volvo · Club e Sociedade · orçamento aprovado e acompanhamento do realizado\", \"textStyle\": {\"fontWeight\": \"normal\", \"fontSize\": \"10pt\", \"color\": \"#C8D6EA\", \"fontFamily\": \"Segoe UI\"}}]}]}}]}, \"vcObjects\": {\"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#0A1F3D'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 0,
+          "y": 70,
+          "z": 1001,
+          "width": 1280,
+          "height": 5,
+          "config": "{\"name\": \"8458c75c27555a049\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 0, \"y\": 70, \"z\": 1001, \"width\": 1280, \"height\": 5}}], \"singleVisual\": {\"visualType\": \"textbox\", \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {\"paragraphs\": [{\"textRuns\": [{\"value\": \" \", \"textStyle\": {\"fontWeight\": \"normal\", \"fontSize\": \"1pt\", \"color\": \"#D4B26A\", \"fontFamily\": \"Segoe UI\"}}]}]}}]}, \"vcObjects\": {\"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#D4B26A'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 24,
+          "y": 88,
+          "z": 2000,
+          "width": 220,
+          "height": 62,
+          "config": "{\"name\": \"3952582b64275e33b\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 24, \"y\": 88, \"z\": 2000, \"width\": 220, \"height\": 62}}], \"singleVisual\": {\"visualType\": \"slicer\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Values\": [{\"queryRef\": \"Itens.Entidade\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"i\", \"Entity\": \"Itens\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"i\"}}, \"Property\": \"Entidade\"}, \"Name\": \"Itens.Entidade\"}]}, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Dropdown'\"}}}}}], \"header\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Entidade'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#0A1F3D'\"}}}}}}}]}, \"vcObjects\": {\"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#E1E5EA'\"}}}}}, \"radius\": {\"expr\": {\"Literal\": {\"Value\": \"10D\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 256,
+          "y": 88,
+          "z": 0,
+          "width": 500,
+          "height": 62,
+          "config": "{\"name\": \"ba85bedf479d5c1b9\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 256, \"y\": 88, \"z\": 0, \"width\": 500, \"height\": 62}}], \"singleVisual\": {\"visualType\": \"card\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Values\": [{\"queryRef\": \"Medidas.Situação do período\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"d\", \"Entity\": \"Medidas\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"d\"}}, \"Property\": \"Situação do período\"}, \"Name\": \"Medidas.Situação do período\"}]}, \"objects\": {\"labels\": [{\"properties\": {\"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#0A1F3D'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"20D\"}}}, \"labelDisplayUnits\": {\"expr\": {\"Literal\": {\"Value\": \"1D\"}}}}}], \"categoryLabels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Período'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#0A1F3D'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"10D\"}}}, \"bold\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#E1E5EA'\"}}}}}, \"radius\": {\"expr\": {\"Literal\": {\"Value\": \"10D\"}}}}}], \"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 24,
+          "y": 162,
+          "z": 0,
+          "width": 196,
+          "height": 92,
+          "config": "{\"name\": \"e3fc7daab5ea5be3a\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 24, \"y\": 162, \"z\": 0, \"width\": 196, \"height\": 92}}], \"singleVisual\": {\"visualType\": \"card\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Values\": [{\"queryRef\": \"Medidas.Receitas Budget 2027\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"d\", \"Entity\": \"Medidas\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"d\"}}, \"Property\": \"Receitas Budget 2027\"}, \"Name\": \"Medidas.Receitas Budget 2027\"}]}, \"objects\": {\"labels\": [{\"properties\": {\"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#0A1F3D'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"20D\"}}}, \"labelDisplayUnits\": {\"expr\": {\"Literal\": {\"Value\": \"1D\"}}}}}], \"categoryLabels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Receitas · budget'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#0A1F3D'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"10D\"}}}, \"bold\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#E1E5EA'\"}}}}}, \"radius\": {\"expr\": {\"Literal\": {\"Value\": \"10D\"}}}}}], \"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 232,
+          "y": 162,
+          "z": 0,
+          "width": 196,
+          "height": 92,
+          "config": "{\"name\": \"7856b75e0b9b598a9\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 232, \"y\": 162, \"z\": 0, \"width\": 196, \"height\": 92}}], \"singleVisual\": {\"visualType\": \"card\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Values\": [{\"queryRef\": \"Medidas.Despesas Budget 2027\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"d\", \"Entity\": \"Medidas\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"d\"}}, \"Property\": \"Despesas Budget 2027\"}, \"Name\": \"Medidas.Despesas Budget 2027\"}]}, \"objects\": {\"labels\": [{\"properties\": {\"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#0A1F3D'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"20D\"}}}, \"labelDisplayUnits\": {\"expr\": {\"Literal\": {\"Value\": \"1D\"}}}}}], \"categoryLabels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Despesas · budget'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#0A1F3D'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"10D\"}}}, \"bold\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#E1E5EA'\"}}}}}, \"radius\": {\"expr\": {\"Literal\": {\"Value\": \"10D\"}}}}}], \"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 440,
+          "y": 162,
+          "z": 0,
+          "width": 196,
+          "height": 92,
+          "config": "{\"name\": \"72b5cd270f87522e9\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 440, \"y\": 162, \"z\": 0, \"width\": 196, \"height\": 92}}], \"singleVisual\": {\"visualType\": \"card\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Values\": [{\"queryRef\": \"Medidas.Resultado Budget 2027\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"d\", \"Entity\": \"Medidas\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"d\"}}, \"Property\": \"Resultado Budget 2027\"}, \"Name\": \"Medidas.Resultado Budget 2027\"}]}, \"objects\": {\"labels\": [{\"properties\": {\"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"20D\"}}}, \"labelDisplayUnits\": {\"expr\": {\"Literal\": {\"Value\": \"1D\"}}}}}], \"categoryLabels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Resultado · budget'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#D4B26A'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"10D\"}}}, \"bold\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#E1E5EA'\"}}}}}, \"radius\": {\"expr\": {\"Literal\": {\"Value\": \"10D\"}}}}}], \"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#12305A'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 648,
+          "y": 162,
+          "z": 0,
+          "width": 196,
+          "height": 92,
+          "config": "{\"name\": \"86181c802c8e5a4c9\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 648, \"y\": 162, \"z\": 0, \"width\": 196, \"height\": 92}}], \"singleVisual\": {\"visualType\": \"card\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Values\": [{\"queryRef\": \"Medidas.Receitas Realizado 2027\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"d\", \"Entity\": \"Medidas\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"d\"}}, \"Property\": \"Receitas Realizado 2027\"}, \"Name\": \"Medidas.Receitas Realizado 2027\"}]}, \"objects\": {\"labels\": [{\"properties\": {\"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#0A1F3D'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"20D\"}}}, \"labelDisplayUnits\": {\"expr\": {\"Literal\": {\"Value\": \"1D\"}}}}}], \"categoryLabels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Receitas · realizado'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#0A1F3D'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"10D\"}}}, \"bold\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#E1E5EA'\"}}}}}, \"radius\": {\"expr\": {\"Literal\": {\"Value\": \"10D\"}}}}}], \"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 856,
+          "y": 162,
+          "z": 0,
+          "width": 196,
+          "height": 92,
+          "config": "{\"name\": \"0bc4f757242052389\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 856, \"y\": 162, \"z\": 0, \"width\": 196, \"height\": 92}}], \"singleVisual\": {\"visualType\": \"card\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Values\": [{\"queryRef\": \"Medidas.Despesas Realizado 2027\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"d\", \"Entity\": \"Medidas\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"d\"}}, \"Property\": \"Despesas Realizado 2027\"}, \"Name\": \"Medidas.Despesas Realizado 2027\"}]}, \"objects\": {\"labels\": [{\"properties\": {\"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#0A1F3D'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"20D\"}}}, \"labelDisplayUnits\": {\"expr\": {\"Literal\": {\"Value\": \"1D\"}}}}}], \"categoryLabels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Despesas · realizado'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#0A1F3D'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"10D\"}}}, \"bold\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#E1E5EA'\"}}}}}, \"radius\": {\"expr\": {\"Literal\": {\"Value\": \"10D\"}}}}}], \"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 1064,
+          "y": 162,
+          "z": 0,
+          "width": 192,
+          "height": 92,
+          "config": "{\"name\": \"52e3703477e65522a\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 1064, \"y\": 162, \"z\": 0, \"width\": 192, \"height\": 92}}], \"singleVisual\": {\"visualType\": \"card\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Values\": [{\"queryRef\": \"Medidas.Resultado Realizado 2027\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"d\", \"Entity\": \"Medidas\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"d\"}}, \"Property\": \"Resultado Realizado 2027\"}, \"Name\": \"Medidas.Resultado Realizado 2027\"}]}, \"objects\": {\"labels\": [{\"properties\": {\"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"20D\"}}}, \"labelDisplayUnits\": {\"expr\": {\"Literal\": {\"Value\": \"1D\"}}}}}], \"categoryLabels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Resultado · realizado'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#D4B26A'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"10D\"}}}, \"bold\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#E1E5EA'\"}}}}}, \"radius\": {\"expr\": {\"Literal\": {\"Value\": \"10D\"}}}}}], \"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#12305A'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 24,
+          "y": 266,
+          "z": 0,
+          "width": 760,
+          "height": 434,
+          "config": "{\"name\": \"15d7373dad725549b\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 24, \"y\": 266, \"z\": 0, \"width\": 760, \"height\": 434}}], \"singleVisual\": {\"visualType\": \"clusteredColumnChart\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Category\": [{\"queryRef\": \"Meses.MesAbrev\", \"active\": true}], \"Y\": [{\"queryRef\": \"Medidas.Despesas Previsto 2027\"}, {\"queryRef\": \"Medidas.Despesas Realizado 2027\"}, {\"queryRef\": \"Medidas.Despesas Realizado 2026\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"e\", \"Entity\": \"Meses\", \"Type\": 0}, {\"Name\": \"d\", \"Entity\": \"Medidas\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"e\"}}, \"Property\": \"MesAbrev\"}, \"Name\": \"Meses.MesAbrev\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"d\"}}, \"Property\": \"Despesas Previsto 2027\"}, \"Name\": \"Medidas.Despesas Previsto 2027\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"d\"}}, \"Property\": \"Despesas Realizado 2027\"}, \"Name\": \"Medidas.Despesas Realizado 2027\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"d\"}}, \"Property\": \"Despesas Realizado 2026\"}, \"Name\": \"Medidas.Despesas Realizado 2026\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"e\"}}, \"Property\": \"MesAbrev\"}}}]}, \"objects\": {\"legend\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"position\": {\"expr\": {\"Literal\": {\"Value\": \"'Top'\"}}}}}], \"labels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Despesas por mês: previsto 2027 × realizado 2027 × realizado 2026'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#0A1F3D'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"11D\"}}}, \"bold\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#E1E5EA'\"}}}}}, \"radius\": {\"expr\": {\"Literal\": {\"Value\": \"10D\"}}}}}], \"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 796,
+          "y": 266,
+          "z": 0,
+          "width": 460,
+          "height": 434,
+          "config": "{\"name\": \"be4963b542fa59eaa\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 796, \"y\": 266, \"z\": 0, \"width\": 460, \"height\": 434}}], \"singleVisual\": {\"visualType\": \"clusteredColumnChart\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Category\": [{\"queryRef\": \"Itens.Entidade\", \"active\": true}], \"Y\": [{\"queryRef\": \"Medidas.Receitas Budget 2027\"}, {\"queryRef\": \"Medidas.Despesas Budget 2027\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"i\", \"Entity\": \"Itens\", \"Type\": 0}, {\"Name\": \"d\", \"Entity\": \"Medidas\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"i\"}}, \"Property\": \"Entidade\"}, \"Name\": \"Itens.Entidade\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"d\"}}, \"Property\": \"Receitas Budget 2027\"}, \"Name\": \"Medidas.Receitas Budget 2027\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"d\"}}, \"Property\": \"Despesas Budget 2027\"}, \"Name\": \"Medidas.Despesas Budget 2027\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"i\"}}, \"Property\": \"Entidade\"}}}]}, \"objects\": {\"legend\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"position\": {\"expr\": {\"Literal\": {\"Value\": \"'Top'\"}}}}}], \"labels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Budget 2027 por entidade'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#0A1F3D'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"11D\"}}}, \"bold\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#E1E5EA'\"}}}}}, \"radius\": {\"expr\": {\"Literal\": {\"Value\": \"10D\"}}}}}], \"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}]}}}",
+          "filters": "[]"
+        }
+      ]
+    },
+    {
+      "name": "Paginacae94f8abc0",
+      "displayName": "Receitas",
+      "displayOption": 1,
+      "height": 720,
+      "width": 1280,
+      "config": "{\"objects\": {\"background\": [{\"properties\": {\"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#F3F5F9'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}]}}",
+      "filters": "[{\"name\": \"0655580b03925f598\", \"expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Entity\": \"Itens\"}}, \"Property\": \"Tipo\"}}, \"filter\": {\"Version\": 2, \"From\": [{\"Name\": \"i\", \"Entity\": \"Itens\", \"Type\": 0}], \"Where\": [{\"Condition\": {\"In\": {\"Expressions\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"i\"}}, \"Property\": \"Tipo\"}}], \"Values\": [[{\"Literal\": {\"Value\": \"'Receita'\"}}]]}}}]}, \"type\": \"Categorical\", \"howCreated\": 1, \"isHiddenInViewMode\": true}]",
+      "visualContainers": [
+        {
+          "x": 0,
+          "y": 0,
+          "z": 1000,
+          "width": 1280,
+          "height": 70,
+          "config": "{\"name\": \"f3937596a65b5cc7a\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 0, \"y\": 0, \"z\": 1000, \"width\": 1280, \"height\": 70}}], \"singleVisual\": {\"visualType\": \"textbox\", \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {\"paragraphs\": [{\"textRuns\": [{\"value\": \"Budget 2027 · Receitas\", \"textStyle\": {\"fontWeight\": \"bold\", \"fontSize\": \"20pt\", \"color\": \"#FFFFFF\", \"fontFamily\": \"Segoe UI\"}}]}, {\"textRuns\": [{\"value\": \"Previsto × realizado 2027, mês a mês · comparação com o realizado de 2026\", \"textStyle\": {\"fontWeight\": \"normal\", \"fontSize\": \"10pt\", \"color\": \"#C8D6EA\", \"fontFamily\": \"Segoe UI\"}}]}]}}]}, \"vcObjects\": {\"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#0A1F3D'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 0,
+          "y": 70,
+          "z": 1001,
+          "width": 1280,
+          "height": 5,
+          "config": "{\"name\": \"ffe6952f803b5bd19\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 0, \"y\": 70, \"z\": 1001, \"width\": 1280, \"height\": 5}}], \"singleVisual\": {\"visualType\": \"textbox\", \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {\"paragraphs\": [{\"textRuns\": [{\"value\": \" \", \"textStyle\": {\"fontWeight\": \"normal\", \"fontSize\": \"1pt\", \"color\": \"#D4B26A\", \"fontFamily\": \"Segoe UI\"}}]}]}}]}, \"vcObjects\": {\"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#D4B26A'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 24,
+          "y": 88,
+          "z": 2000,
+          "width": 200,
+          "height": 62,
+          "config": "{\"name\": \"000932e83d175d78a\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 24, \"y\": 88, \"z\": 2000, \"width\": 200, \"height\": 62}}], \"singleVisual\": {\"visualType\": \"slicer\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Values\": [{\"queryRef\": \"Itens.Entidade\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"i\", \"Entity\": \"Itens\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"i\"}}, \"Property\": \"Entidade\"}, \"Name\": \"Itens.Entidade\"}]}, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Dropdown'\"}}}}}], \"header\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Entidade'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#0A1F3D'\"}}}}}}}]}, \"vcObjects\": {\"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#E1E5EA'\"}}}}}, \"radius\": {\"expr\": {\"Literal\": {\"Value\": \"10D\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 236,
+          "y": 88,
+          "z": 2000,
+          "width": 520,
+          "height": 62,
+          "config": "{\"name\": \"f750b1a8f11c5980a\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 236, \"y\": 88, \"z\": 2000, \"width\": 520, \"height\": 62}}], \"singleVisual\": {\"visualType\": \"slicer\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Values\": [{\"queryRef\": \"Meses.MesAbrev\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"e\", \"Entity\": \"Meses\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"e\"}}, \"Property\": \"MesAbrev\"}, \"Name\": \"Meses.MesAbrev\"}]}, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Basic'\"}}}}}], \"header\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Meses'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#0A1F3D'\"}}}}}}}], \"general\": [{\"properties\": {\"orientation\": {\"expr\": {\"Literal\": {\"Value\": \"1D\"}}}}}], \"items\": [{\"properties\": {\"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#0A1F3D'\"}}}}}}}]}, \"vcObjects\": {\"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#E1E5EA'\"}}}}}, \"radius\": {\"expr\": {\"Literal\": {\"Value\": \"10D\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 768,
+          "y": 88,
+          "z": 0,
+          "width": 488,
+          "height": 62,
+          "config": "{\"name\": \"c1605e0260a35e348\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 768, \"y\": 88, \"z\": 0, \"width\": 488, \"height\": 62}}], \"singleVisual\": {\"visualType\": \"card\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Values\": [{\"queryRef\": \"Medidas.Situação do período\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"d\", \"Entity\": \"Medidas\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"d\"}}, \"Property\": \"Situação do período\"}, \"Name\": \"Medidas.Situação do período\"}]}, \"objects\": {\"labels\": [{\"properties\": {\"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#0A1F3D'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"20D\"}}}, \"labelDisplayUnits\": {\"expr\": {\"Literal\": {\"Value\": \"1D\"}}}}}], \"categoryLabels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Período'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#0A1F3D'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"10D\"}}}, \"bold\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#E1E5EA'\"}}}}}, \"radius\": {\"expr\": {\"Literal\": {\"Value\": \"10D\"}}}}}], \"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 24,
+          "y": 162,
+          "z": 0,
+          "width": 240,
+          "height": 92,
+          "config": "{\"name\": \"4733bb2a06df51ee8\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 24, \"y\": 162, \"z\": 0, \"width\": 240, \"height\": 92}}], \"singleVisual\": {\"visualType\": \"card\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Values\": [{\"queryRef\": \"Medidas.Budget 2027\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"d\", \"Entity\": \"Medidas\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"d\"}}, \"Property\": \"Budget 2027\"}, \"Name\": \"Medidas.Budget 2027\"}]}, \"objects\": {\"labels\": [{\"properties\": {\"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#0A1F3D'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"20D\"}}}, \"labelDisplayUnits\": {\"expr\": {\"Literal\": {\"Value\": \"1D\"}}}}}], \"categoryLabels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Budget 2027 (ano)'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#0A1F3D'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"10D\"}}}, \"bold\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#E1E5EA'\"}}}}}, \"radius\": {\"expr\": {\"Literal\": {\"Value\": \"10D\"}}}}}], \"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 276,
+          "y": 162,
+          "z": 0,
+          "width": 240,
+          "height": 92,
+          "config": "{\"name\": \"d07997cdb191586c8\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 276, \"y\": 162, \"z\": 0, \"width\": 240, \"height\": 92}}], \"singleVisual\": {\"visualType\": \"card\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Values\": [{\"queryRef\": \"Medidas.Previsto acumulado\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"d\", \"Entity\": \"Medidas\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"d\"}}, \"Property\": \"Previsto acumulado\"}, \"Name\": \"Medidas.Previsto acumulado\"}]}, \"objects\": {\"labels\": [{\"properties\": {\"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#0A1F3D'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"20D\"}}}, \"labelDisplayUnits\": {\"expr\": {\"Literal\": {\"Value\": \"1D\"}}}}}], \"categoryLabels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Previsto acumulado'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#0A1F3D'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"10D\"}}}, \"bold\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#E1E5EA'\"}}}}}, \"radius\": {\"expr\": {\"Literal\": {\"Value\": \"10D\"}}}}}], \"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 528,
+          "y": 162,
+          "z": 0,
+          "width": 240,
+          "height": 92,
+          "config": "{\"name\": \"329fc99edd0f5c338\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 528, \"y\": 162, \"z\": 0, \"width\": 240, \"height\": 92}}], \"singleVisual\": {\"visualType\": \"card\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Values\": [{\"queryRef\": \"Medidas.Realizado acumulado\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"d\", \"Entity\": \"Medidas\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"d\"}}, \"Property\": \"Realizado acumulado\"}, \"Name\": \"Medidas.Realizado acumulado\"}]}, \"objects\": {\"labels\": [{\"properties\": {\"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#0A1F3D'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"20D\"}}}, \"labelDisplayUnits\": {\"expr\": {\"Literal\": {\"Value\": \"1D\"}}}}}], \"categoryLabels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Realizado acumulado'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#0A1F3D'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"10D\"}}}, \"bold\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#E1E5EA'\"}}}}}, \"radius\": {\"expr\": {\"Literal\": {\"Value\": \"10D\"}}}}}], \"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 780,
+          "y": 162,
+          "z": 0,
+          "width": 240,
+          "height": 92,
+          "config": "{\"name\": \"639c245ef9405890b\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 780, \"y\": 162, \"z\": 0, \"width\": 240, \"height\": 92}}], \"singleVisual\": {\"visualType\": \"card\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Values\": [{\"queryRef\": \"Medidas.Saldo acumulado\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"d\", \"Entity\": \"Medidas\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"d\"}}, \"Property\": \"Saldo acumulado\"}, \"Name\": \"Medidas.Saldo acumulado\"}]}, \"objects\": {\"labels\": [{\"properties\": {\"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"20D\"}}}, \"labelDisplayUnits\": {\"expr\": {\"Literal\": {\"Value\": \"1D\"}}}}}], \"categoryLabels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Saldo (+ favorável)'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#D4B26A'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"10D\"}}}, \"bold\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#E1E5EA'\"}}}}}, \"radius\": {\"expr\": {\"Literal\": {\"Value\": \"10D\"}}}}}], \"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#12305A'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 1032,
+          "y": 162,
+          "z": 0,
+          "width": 224,
+          "height": 92,
+          "config": "{\"name\": \"a0300752d1235381b\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 1032, \"y\": 162, \"z\": 0, \"width\": 224, \"height\": 92}}], \"singleVisual\": {\"visualType\": \"card\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Values\": [{\"queryRef\": \"Medidas.% Execução\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"d\", \"Entity\": \"Medidas\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"d\"}}, \"Property\": \"% Execução\"}, \"Name\": \"Medidas.% Execução\"}]}, \"objects\": {\"labels\": [{\"properties\": {\"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#0A1F3D'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"20D\"}}}, \"labelDisplayUnits\": {\"expr\": {\"Literal\": {\"Value\": \"1D\"}}}}}], \"categoryLabels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'% de execução'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#0A1F3D'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"10D\"}}}, \"bold\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#E1E5EA'\"}}}}}, \"radius\": {\"expr\": {\"Literal\": {\"Value\": \"10D\"}}}}}], \"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 24,
+          "y": 266,
+          "z": 0,
+          "width": 560,
+          "height": 434,
+          "config": "{\"name\": \"295ac84e4d6859d8b\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 24, \"y\": 266, \"z\": 0, \"width\": 560, \"height\": 434}}], \"singleVisual\": {\"visualType\": \"clusteredColumnChart\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Category\": [{\"queryRef\": \"Meses.MesAbrev\", \"active\": true}], \"Y\": [{\"queryRef\": \"Medidas.Previsto 2027\"}, {\"queryRef\": \"Medidas.Realizado 2027\"}, {\"queryRef\": \"Medidas.Realizado 2026\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"e\", \"Entity\": \"Meses\", \"Type\": 0}, {\"Name\": \"d\", \"Entity\": \"Medidas\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"e\"}}, \"Property\": \"MesAbrev\"}, \"Name\": \"Meses.MesAbrev\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"d\"}}, \"Property\": \"Previsto 2027\"}, \"Name\": \"Medidas.Previsto 2027\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"d\"}}, \"Property\": \"Realizado 2027\"}, \"Name\": \"Medidas.Realizado 2027\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"d\"}}, \"Property\": \"Realizado 2026\"}, \"Name\": \"Medidas.Realizado 2026\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"e\"}}, \"Property\": \"MesAbrev\"}}}]}, \"objects\": {\"legend\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"position\": {\"expr\": {\"Literal\": {\"Value\": \"'Top'\"}}}}}], \"labels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Receitas por mês'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#0A1F3D'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"11D\"}}}, \"bold\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#E1E5EA'\"}}}}}, \"radius\": {\"expr\": {\"Literal\": {\"Value\": \"10D\"}}}}}], \"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 596,
+          "y": 266,
+          "z": 0,
+          "width": 660,
+          "height": 434,
+          "config": "{\"name\": \"e8c17db1d4515a159\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 596, \"y\": 266, \"z\": 0, \"width\": 660, \"height\": 434}}], \"singleVisual\": {\"visualType\": \"pivotTable\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Rows\": [{\"queryRef\": \"Itens.Grupo\", \"active\": true}, {\"queryRef\": \"Itens.Item\", \"active\": true}], \"Values\": [{\"queryRef\": \"Medidas.Budget 2027\"}, {\"queryRef\": \"Medidas.Previsto acumulado\"}, {\"queryRef\": \"Medidas.Realizado acumulado\"}, {\"queryRef\": \"Medidas.Saldo acumulado\"}, {\"queryRef\": \"Medidas.% Execução\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"i\", \"Entity\": \"Itens\", \"Type\": 0}, {\"Name\": \"d\", \"Entity\": \"Medidas\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"i\"}}, \"Property\": \"Grupo\"}, \"Name\": \"Itens.Grupo\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"i\"}}, \"Property\": \"Item\"}, \"Name\": \"Itens.Item\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"d\"}}, \"Property\": \"Budget 2027\"}, \"Name\": \"Medidas.Budget 2027\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"d\"}}, \"Property\": \"Previsto acumulado\"}, \"Name\": \"Medidas.Previsto acumulado\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"d\"}}, \"Property\": \"Realizado acumulado\"}, \"Name\": \"Medidas.Realizado acumulado\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"d\"}}, \"Property\": \"Saldo acumulado\"}, \"Name\": \"Medidas.Saldo acumulado\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"d\"}}, \"Property\": \"% Execução\"}, \"Name\": \"Medidas.% Execução\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"i\"}}, \"Property\": \"Grupo\"}}}]}, \"objects\": {\"columnHeaders\": [{\"properties\": {\"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"backColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#12305A'\"}}}}}, \"bold\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}], \"rowHeaders\": [{\"properties\": {\"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#0A1F3D'\"}}}}}}}], \"subTotals\": [{\"properties\": {\"rowSubtotals\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Receitas por grupo e item'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#0A1F3D'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"11D\"}}}, \"bold\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#E1E5EA'\"}}}}}, \"radius\": {\"expr\": {\"Literal\": {\"Value\": \"10D\"}}}}}], \"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}]}}}",
+          "filters": "[]"
+        }
+      ]
+    },
+    {
+      "name": "Pagina6ac0816dec5",
+      "displayName": "Despesas",
+      "displayOption": 1,
+      "height": 720,
+      "width": 1280,
+      "config": "{\"objects\": {\"background\": [{\"properties\": {\"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#F3F5F9'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}]}}",
+      "filters": "[{\"name\": \"ef7fff430434510ca\", \"expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Entity\": \"Itens\"}}, \"Property\": \"Tipo\"}}, \"filter\": {\"Version\": 2, \"From\": [{\"Name\": \"i\", \"Entity\": \"Itens\", \"Type\": 0}], \"Where\": [{\"Condition\": {\"In\": {\"Expressions\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"i\"}}, \"Property\": \"Tipo\"}}], \"Values\": [[{\"Literal\": {\"Value\": \"'Despesa'\"}}]]}}}]}, \"type\": \"Categorical\", \"howCreated\": 1, \"isHiddenInViewMode\": true}]",
+      "visualContainers": [
+        {
+          "x": 0,
+          "y": 0,
+          "z": 1000,
+          "width": 1280,
+          "height": 70,
+          "config": "{\"name\": \"ac639b2e96875934a\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 0, \"y\": 0, \"z\": 1000, \"width\": 1280, \"height\": 70}}], \"singleVisual\": {\"visualType\": \"textbox\", \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {\"paragraphs\": [{\"textRuns\": [{\"value\": \"Budget 2027 · Despesas\", \"textStyle\": {\"fontWeight\": \"bold\", \"fontSize\": \"20pt\", \"color\": \"#FFFFFF\", \"fontFamily\": \"Segoe UI\"}}]}, {\"textRuns\": [{\"value\": \"Previsto × realizado 2027, mês a mês · comparação com o realizado de 2026\", \"textStyle\": {\"fontWeight\": \"normal\", \"fontSize\": \"10pt\", \"color\": \"#C8D6EA\", \"fontFamily\": \"Segoe UI\"}}]}]}}]}, \"vcObjects\": {\"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#0A1F3D'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 0,
+          "y": 70,
+          "z": 1001,
+          "width": 1280,
+          "height": 5,
+          "config": "{\"name\": \"45193c11e2f75b26b\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 0, \"y\": 70, \"z\": 1001, \"width\": 1280, \"height\": 5}}], \"singleVisual\": {\"visualType\": \"textbox\", \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {\"paragraphs\": [{\"textRuns\": [{\"value\": \" \", \"textStyle\": {\"fontWeight\": \"normal\", \"fontSize\": \"1pt\", \"color\": \"#D4B26A\", \"fontFamily\": \"Segoe UI\"}}]}]}}]}, \"vcObjects\": {\"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#D4B26A'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 24,
+          "y": 88,
+          "z": 2000,
+          "width": 200,
+          "height": 62,
+          "config": "{\"name\": \"7d8a77f0c80f50fdb\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 24, \"y\": 88, \"z\": 2000, \"width\": 200, \"height\": 62}}], \"singleVisual\": {\"visualType\": \"slicer\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Values\": [{\"queryRef\": \"Itens.Entidade\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"i\", \"Entity\": \"Itens\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"i\"}}, \"Property\": \"Entidade\"}, \"Name\": \"Itens.Entidade\"}]}, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Dropdown'\"}}}}}], \"header\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Entidade'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#0A1F3D'\"}}}}}}}]}, \"vcObjects\": {\"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#E1E5EA'\"}}}}}, \"radius\": {\"expr\": {\"Literal\": {\"Value\": \"10D\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 236,
+          "y": 88,
+          "z": 2000,
+          "width": 520,
+          "height": 62,
+          "config": "{\"name\": \"3acb2903a9165426b\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 236, \"y\": 88, \"z\": 2000, \"width\": 520, \"height\": 62}}], \"singleVisual\": {\"visualType\": \"slicer\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Values\": [{\"queryRef\": \"Meses.MesAbrev\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"e\", \"Entity\": \"Meses\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"e\"}}, \"Property\": \"MesAbrev\"}, \"Name\": \"Meses.MesAbrev\"}]}, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Basic'\"}}}}}], \"header\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Meses'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#0A1F3D'\"}}}}}}}], \"general\": [{\"properties\": {\"orientation\": {\"expr\": {\"Literal\": {\"Value\": \"1D\"}}}}}], \"items\": [{\"properties\": {\"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#0A1F3D'\"}}}}}}}]}, \"vcObjects\": {\"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#E1E5EA'\"}}}}}, \"radius\": {\"expr\": {\"Literal\": {\"Value\": \"10D\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 768,
+          "y": 88,
+          "z": 0,
+          "width": 488,
+          "height": 62,
+          "config": "{\"name\": \"30f969e491905a59a\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 768, \"y\": 88, \"z\": 0, \"width\": 488, \"height\": 62}}], \"singleVisual\": {\"visualType\": \"card\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Values\": [{\"queryRef\": \"Medidas.Situação do período\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"d\", \"Entity\": \"Medidas\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"d\"}}, \"Property\": \"Situação do período\"}, \"Name\": \"Medidas.Situação do período\"}]}, \"objects\": {\"labels\": [{\"properties\": {\"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#0A1F3D'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"20D\"}}}, \"labelDisplayUnits\": {\"expr\": {\"Literal\": {\"Value\": \"1D\"}}}}}], \"categoryLabels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Período'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#0A1F3D'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"10D\"}}}, \"bold\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#E1E5EA'\"}}}}}, \"radius\": {\"expr\": {\"Literal\": {\"Value\": \"10D\"}}}}}], \"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 24,
+          "y": 162,
+          "z": 0,
+          "width": 240,
+          "height": 92,
+          "config": "{\"name\": \"10def83cc77d5cc1b\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 24, \"y\": 162, \"z\": 0, \"width\": 240, \"height\": 92}}], \"singleVisual\": {\"visualType\": \"card\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Values\": [{\"queryRef\": \"Medidas.Budget 2027\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"d\", \"Entity\": \"Medidas\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"d\"}}, \"Property\": \"Budget 2027\"}, \"Name\": \"Medidas.Budget 2027\"}]}, \"objects\": {\"labels\": [{\"properties\": {\"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#0A1F3D'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"20D\"}}}, \"labelDisplayUnits\": {\"expr\": {\"Literal\": {\"Value\": \"1D\"}}}}}], \"categoryLabels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Budget 2027 (ano)'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#0A1F3D'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"10D\"}}}, \"bold\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#E1E5EA'\"}}}}}, \"radius\": {\"expr\": {\"Literal\": {\"Value\": \"10D\"}}}}}], \"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 276,
+          "y": 162,
+          "z": 0,
+          "width": 240,
+          "height": 92,
+          "config": "{\"name\": \"d7b59540a6f75783b\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 276, \"y\": 162, \"z\": 0, \"width\": 240, \"height\": 92}}], \"singleVisual\": {\"visualType\": \"card\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Values\": [{\"queryRef\": \"Medidas.Previsto acumulado\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"d\", \"Entity\": \"Medidas\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"d\"}}, \"Property\": \"Previsto acumulado\"}, \"Name\": \"Medidas.Previsto acumulado\"}]}, \"objects\": {\"labels\": [{\"properties\": {\"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#0A1F3D'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"20D\"}}}, \"labelDisplayUnits\": {\"expr\": {\"Literal\": {\"Value\": \"1D\"}}}}}], \"categoryLabels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Previsto acumulado'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#0A1F3D'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"10D\"}}}, \"bold\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#E1E5EA'\"}}}}}, \"radius\": {\"expr\": {\"Literal\": {\"Value\": \"10D\"}}}}}], \"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 528,
+          "y": 162,
+          "z": 0,
+          "width": 240,
+          "height": 92,
+          "config": "{\"name\": \"9ee18c2333f0511ab\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 528, \"y\": 162, \"z\": 0, \"width\": 240, \"height\": 92}}], \"singleVisual\": {\"visualType\": \"card\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Values\": [{\"queryRef\": \"Medidas.Realizado acumulado\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"d\", \"Entity\": \"Medidas\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"d\"}}, \"Property\": \"Realizado acumulado\"}, \"Name\": \"Medidas.Realizado acumulado\"}]}, \"objects\": {\"labels\": [{\"properties\": {\"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#0A1F3D'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"20D\"}}}, \"labelDisplayUnits\": {\"expr\": {\"Literal\": {\"Value\": \"1D\"}}}}}], \"categoryLabels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Realizado acumulado'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#0A1F3D'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"10D\"}}}, \"bold\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#E1E5EA'\"}}}}}, \"radius\": {\"expr\": {\"Literal\": {\"Value\": \"10D\"}}}}}], \"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 780,
+          "y": 162,
+          "z": 0,
+          "width": 240,
+          "height": 92,
+          "config": "{\"name\": \"ede928c952b45e09a\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 780, \"y\": 162, \"z\": 0, \"width\": 240, \"height\": 92}}], \"singleVisual\": {\"visualType\": \"card\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Values\": [{\"queryRef\": \"Medidas.Saldo acumulado\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"d\", \"Entity\": \"Medidas\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"d\"}}, \"Property\": \"Saldo acumulado\"}, \"Name\": \"Medidas.Saldo acumulado\"}]}, \"objects\": {\"labels\": [{\"properties\": {\"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"20D\"}}}, \"labelDisplayUnits\": {\"expr\": {\"Literal\": {\"Value\": \"1D\"}}}}}], \"categoryLabels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Saldo (+ favorável)'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#D4B26A'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"10D\"}}}, \"bold\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#E1E5EA'\"}}}}}, \"radius\": {\"expr\": {\"Literal\": {\"Value\": \"10D\"}}}}}], \"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#12305A'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 1032,
+          "y": 162,
+          "z": 0,
+          "width": 224,
+          "height": 92,
+          "config": "{\"name\": \"8c6014fd78715cfbb\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 1032, \"y\": 162, \"z\": 0, \"width\": 224, \"height\": 92}}], \"singleVisual\": {\"visualType\": \"card\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Values\": [{\"queryRef\": \"Medidas.% Execução\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"d\", \"Entity\": \"Medidas\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"d\"}}, \"Property\": \"% Execução\"}, \"Name\": \"Medidas.% Execução\"}]}, \"objects\": {\"labels\": [{\"properties\": {\"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#0A1F3D'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"20D\"}}}, \"labelDisplayUnits\": {\"expr\": {\"Literal\": {\"Value\": \"1D\"}}}}}], \"categoryLabels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'% de execução'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#0A1F3D'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"10D\"}}}, \"bold\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#E1E5EA'\"}}}}}, \"radius\": {\"expr\": {\"Literal\": {\"Value\": \"10D\"}}}}}], \"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 24,
+          "y": 266,
+          "z": 0,
+          "width": 560,
+          "height": 434,
+          "config": "{\"name\": \"3c2400eee0b956d88\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 24, \"y\": 266, \"z\": 0, \"width\": 560, \"height\": 434}}], \"singleVisual\": {\"visualType\": \"clusteredColumnChart\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Category\": [{\"queryRef\": \"Meses.MesAbrev\", \"active\": true}], \"Y\": [{\"queryRef\": \"Medidas.Previsto 2027\"}, {\"queryRef\": \"Medidas.Realizado 2027\"}, {\"queryRef\": \"Medidas.Realizado 2026\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"e\", \"Entity\": \"Meses\", \"Type\": 0}, {\"Name\": \"d\", \"Entity\": \"Medidas\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"e\"}}, \"Property\": \"MesAbrev\"}, \"Name\": \"Meses.MesAbrev\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"d\"}}, \"Property\": \"Previsto 2027\"}, \"Name\": \"Medidas.Previsto 2027\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"d\"}}, \"Property\": \"Realizado 2027\"}, \"Name\": \"Medidas.Realizado 2027\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"d\"}}, \"Property\": \"Realizado 2026\"}, \"Name\": \"Medidas.Realizado 2026\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"e\"}}, \"Property\": \"MesAbrev\"}}}]}, \"objects\": {\"legend\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"position\": {\"expr\": {\"Literal\": {\"Value\": \"'Top'\"}}}}}], \"labels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Despesas por mês'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#0A1F3D'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"11D\"}}}, \"bold\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#E1E5EA'\"}}}}}, \"radius\": {\"expr\": {\"Literal\": {\"Value\": \"10D\"}}}}}], \"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 596,
+          "y": 266,
+          "z": 0,
+          "width": 660,
+          "height": 434,
+          "config": "{\"name\": \"5519f267049d515e9\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 596, \"y\": 266, \"z\": 0, \"width\": 660, \"height\": 434}}], \"singleVisual\": {\"visualType\": \"pivotTable\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Rows\": [{\"queryRef\": \"Itens.Grupo\", \"active\": true}, {\"queryRef\": \"Itens.Item\", \"active\": true}], \"Values\": [{\"queryRef\": \"Medidas.Budget 2027\"}, {\"queryRef\": \"Medidas.Previsto acumulado\"}, {\"queryRef\": \"Medidas.Realizado acumulado\"}, {\"queryRef\": \"Medidas.Saldo acumulado\"}, {\"queryRef\": \"Medidas.% Execução\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"i\", \"Entity\": \"Itens\", \"Type\": 0}, {\"Name\": \"d\", \"Entity\": \"Medidas\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"i\"}}, \"Property\": \"Grupo\"}, \"Name\": \"Itens.Grupo\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"i\"}}, \"Property\": \"Item\"}, \"Name\": \"Itens.Item\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"d\"}}, \"Property\": \"Budget 2027\"}, \"Name\": \"Medidas.Budget 2027\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"d\"}}, \"Property\": \"Previsto acumulado\"}, \"Name\": \"Medidas.Previsto acumulado\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"d\"}}, \"Property\": \"Realizado acumulado\"}, \"Name\": \"Medidas.Realizado acumulado\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"d\"}}, \"Property\": \"Saldo acumulado\"}, \"Name\": \"Medidas.Saldo acumulado\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"d\"}}, \"Property\": \"% Execução\"}, \"Name\": \"Medidas.% Execução\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"i\"}}, \"Property\": \"Grupo\"}}}]}, \"objects\": {\"columnHeaders\": [{\"properties\": {\"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"backColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#12305A'\"}}}}}, \"bold\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}], \"rowHeaders\": [{\"properties\": {\"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#0A1F3D'\"}}}}}}}], \"subTotals\": [{\"properties\": {\"rowSubtotals\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Despesas por grupo e item'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#0A1F3D'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"11D\"}}}, \"bold\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#E1E5EA'\"}}}}}, \"radius\": {\"expr\": {\"Literal\": {\"Value\": \"10D\"}}}}}], \"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}]}}}",
+          "filters": "[]"
+        }
+      ]
+    },
+    {
+      "name": "Pagina014b2aa92bb",
+      "displayName": "Budget 2027 x 2026",
+      "displayOption": 1,
+      "height": 720,
+      "width": 1280,
+      "config": "{\"objects\": {\"background\": [{\"properties\": {\"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#F3F5F9'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}]}}",
+      "filters": "[]",
+      "visualContainers": [
+        {
+          "x": 0,
+          "y": 0,
+          "z": 1000,
+          "width": 1280,
+          "height": 70,
+          "config": "{\"name\": \"cef0c10e9764587b9\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 0, \"y\": 0, \"z\": 1000, \"width\": 1280, \"height\": 70}}], \"singleVisual\": {\"visualType\": \"textbox\", \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {\"paragraphs\": [{\"textRuns\": [{\"value\": \"Budget 2027 · Budget 2027 × 2026\", \"textStyle\": {\"fontWeight\": \"bold\", \"fontSize\": \"20pt\", \"color\": \"#FFFFFF\", \"fontFamily\": \"Segoe UI\"}}]}, {\"textRuns\": [{\"value\": \"Comparação do orçamento aprovado com o Budget 2026 e com o realizado de 2026 (jan–out)\", \"textStyle\": {\"fontWeight\": \"normal\", \"fontSize\": \"10pt\", \"color\": \"#C8D6EA\", \"fontFamily\": \"Segoe UI\"}}]}]}}]}, \"vcObjects\": {\"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#0A1F3D'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 0,
+          "y": 70,
+          "z": 1001,
+          "width": 1280,
+          "height": 5,
+          "config": "{\"name\": \"c96288d878685df6b\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 0, \"y\": 70, \"z\": 1001, \"width\": 1280, \"height\": 5}}], \"singleVisual\": {\"visualType\": \"textbox\", \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {\"paragraphs\": [{\"textRuns\": [{\"value\": \" \", \"textStyle\": {\"fontWeight\": \"normal\", \"fontSize\": \"1pt\", \"color\": \"#D4B26A\", \"fontFamily\": \"Segoe UI\"}}]}]}}]}, \"vcObjects\": {\"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#D4B26A'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 24,
+          "y": 88,
+          "z": 2000,
+          "width": 220,
+          "height": 62,
+          "config": "{\"name\": \"af5127be24a650349\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 24, \"y\": 88, \"z\": 2000, \"width\": 220, \"height\": 62}}], \"singleVisual\": {\"visualType\": \"slicer\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Values\": [{\"queryRef\": \"Itens.Entidade\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"i\", \"Entity\": \"Itens\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"i\"}}, \"Property\": \"Entidade\"}, \"Name\": \"Itens.Entidade\"}]}, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Dropdown'\"}}}}}], \"header\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Entidade'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#0A1F3D'\"}}}}}}}]}, \"vcObjects\": {\"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#E1E5EA'\"}}}}}, \"radius\": {\"expr\": {\"Literal\": {\"Value\": \"10D\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 256,
+          "y": 88,
+          "z": 2000,
+          "width": 220,
+          "height": 62,
+          "config": "{\"name\": \"0d594b3c6d5d505e8\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 256, \"y\": 88, \"z\": 2000, \"width\": 220, \"height\": 62}}], \"singleVisual\": {\"visualType\": \"slicer\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Values\": [{\"queryRef\": \"Itens.Tipo\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"i\", \"Entity\": \"Itens\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"i\"}}, \"Property\": \"Tipo\"}, \"Name\": \"Itens.Tipo\"}]}, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Dropdown'\"}}}}}], \"header\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Receitas ou despesas'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#0A1F3D'\"}}}}}}}]}, \"vcObjects\": {\"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#E1E5EA'\"}}}}}, \"radius\": {\"expr\": {\"Literal\": {\"Value\": \"10D\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 488,
+          "y": 88,
+          "z": 0,
+          "width": 250,
+          "height": 62,
+          "config": "{\"name\": \"dd0f5cb56393537bb\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 488, \"y\": 88, \"z\": 0, \"width\": 250, \"height\": 62}}], \"singleVisual\": {\"visualType\": \"card\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Values\": [{\"queryRef\": \"Medidas.Budget 2026\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"d\", \"Entity\": \"Medidas\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"d\"}}, \"Property\": \"Budget 2026\"}, \"Name\": \"Medidas.Budget 2026\"}]}, \"objects\": {\"labels\": [{\"properties\": {\"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#0A1F3D'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"20D\"}}}, \"labelDisplayUnits\": {\"expr\": {\"Literal\": {\"Value\": \"1D\"}}}}}], \"categoryLabels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Budget 2026'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#0A1F3D'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"10D\"}}}, \"bold\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#E1E5EA'\"}}}}}, \"radius\": {\"expr\": {\"Literal\": {\"Value\": \"10D\"}}}}}], \"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 750,
+          "y": 88,
+          "z": 0,
+          "width": 250,
+          "height": 62,
+          "config": "{\"name\": \"0f00fc218f2351b1a\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 750, \"y\": 88, \"z\": 0, \"width\": 250, \"height\": 62}}], \"singleVisual\": {\"visualType\": \"card\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Values\": [{\"queryRef\": \"Medidas.Budget 2027\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"d\", \"Entity\": \"Medidas\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"d\"}}, \"Property\": \"Budget 2027\"}, \"Name\": \"Medidas.Budget 2027\"}]}, \"objects\": {\"labels\": [{\"properties\": {\"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#0A1F3D'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"20D\"}}}, \"labelDisplayUnits\": {\"expr\": {\"Literal\": {\"Value\": \"1D\"}}}}}], \"categoryLabels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Budget 2027'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#0A1F3D'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"10D\"}}}, \"bold\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#E1E5EA'\"}}}}}, \"radius\": {\"expr\": {\"Literal\": {\"Value\": \"10D\"}}}}}], \"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 1012,
+          "y": 88,
+          "z": 0,
+          "width": 244,
+          "height": 62,
+          "config": "{\"name\": \"c856a48eb7cd59bf9\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 1012, \"y\": 88, \"z\": 0, \"width\": 244, \"height\": 62}}], \"singleVisual\": {\"visualType\": \"card\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Values\": [{\"queryRef\": \"Medidas.Variação vs 2026\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"d\", \"Entity\": \"Medidas\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"d\"}}, \"Property\": \"Variação vs 2026\"}, \"Name\": \"Medidas.Variação vs 2026\"}]}, \"objects\": {\"labels\": [{\"properties\": {\"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"20D\"}}}, \"labelDisplayUnits\": {\"expr\": {\"Literal\": {\"Value\": \"1D\"}}}}}], \"categoryLabels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Variação'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#D4B26A'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"10D\"}}}, \"bold\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#E1E5EA'\"}}}}}, \"radius\": {\"expr\": {\"Literal\": {\"Value\": \"10D\"}}}}}], \"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#12305A'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 24,
+          "y": 162,
+          "z": 0,
+          "width": 520,
+          "height": 538,
+          "config": "{\"name\": \"8a26ed2eeef356aa9\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 24, \"y\": 162, \"z\": 0, \"width\": 520, \"height\": 538}}], \"singleVisual\": {\"visualType\": \"clusteredBarChart\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Category\": [{\"queryRef\": \"Itens.Grupo\", \"active\": true}], \"Y\": [{\"queryRef\": \"Medidas.Budget 2026\"}, {\"queryRef\": \"Medidas.Budget 2027\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"i\", \"Entity\": \"Itens\", \"Type\": 0}, {\"Name\": \"d\", \"Entity\": \"Medidas\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"i\"}}, \"Property\": \"Grupo\"}, \"Name\": \"Itens.Grupo\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"d\"}}, \"Property\": \"Budget 2026\"}, \"Name\": \"Medidas.Budget 2026\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"d\"}}, \"Property\": \"Budget 2027\"}, \"Name\": \"Medidas.Budget 2027\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"i\"}}, \"Property\": \"Grupo\"}}}]}, \"objects\": {\"legend\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"position\": {\"expr\": {\"Literal\": {\"Value\": \"'Top'\"}}}}}], \"labels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Budget por grupo'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#0A1F3D'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"11D\"}}}, \"bold\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#E1E5EA'\"}}}}}, \"radius\": {\"expr\": {\"Literal\": {\"Value\": \"10D\"}}}}}], \"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 556,
+          "y": 162,
+          "z": 0,
+          "width": 700,
+          "height": 538,
+          "config": "{\"name\": \"b05963bf90bf5270a\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 556, \"y\": 162, \"z\": 0, \"width\": 700, \"height\": 538}}], \"singleVisual\": {\"visualType\": \"pivotTable\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Rows\": [{\"queryRef\": \"Itens.Grupo\", \"active\": true}, {\"queryRef\": \"Itens.Item\", \"active\": true}], \"Values\": [{\"queryRef\": \"Medidas.Budget 2026\"}, {\"queryRef\": \"Medidas.Realizado 2026 jan-out\"}, {\"queryRef\": \"Medidas.Budget 2027\"}, {\"queryRef\": \"Medidas.Variação vs 2026\"}, {\"queryRef\": \"Medidas.Variação % vs 2026\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"i\", \"Entity\": \"Itens\", \"Type\": 0}, {\"Name\": \"d\", \"Entity\": \"Medidas\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"i\"}}, \"Property\": \"Grupo\"}, \"Name\": \"Itens.Grupo\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"i\"}}, \"Property\": \"Item\"}, \"Name\": \"Itens.Item\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"d\"}}, \"Property\": \"Budget 2026\"}, \"Name\": \"Medidas.Budget 2026\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"d\"}}, \"Property\": \"Realizado 2026 jan-out\"}, \"Name\": \"Medidas.Realizado 2026 jan-out\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"d\"}}, \"Property\": \"Budget 2027\"}, \"Name\": \"Medidas.Budget 2027\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"d\"}}, \"Property\": \"Variação vs 2026\"}, \"Name\": \"Medidas.Variação vs 2026\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"d\"}}, \"Property\": \"Variação % vs 2026\"}, \"Name\": \"Medidas.Variação % vs 2026\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"i\"}}, \"Property\": \"Grupo\"}}}]}, \"objects\": {\"columnHeaders\": [{\"properties\": {\"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"backColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#12305A'\"}}}}}, \"bold\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}], \"rowHeaders\": [{\"properties\": {\"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#0A1F3D'\"}}}}}}}], \"subTotals\": [{\"properties\": {\"rowSubtotals\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Detalhe por item'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#0A1F3D'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"11D\"}}}, \"bold\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#E1E5EA'\"}}}}}, \"radius\": {\"expr\": {\"Literal\": {\"Value\": \"10D\"}}}}}], \"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}]}}}",
+          "filters": "[]"
+        }
+      ]
+    },
+    {
+      "name": "Pagina46cad4278b3",
+      "displayName": "Pontos de atenção",
+      "displayOption": 1,
+      "height": 720,
+      "width": 1280,
+      "config": "{\"objects\": {\"background\": [{\"properties\": {\"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#F3F5F9'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}]}}",
+      "filters": "[]",
+      "visualContainers": [
+        {
+          "x": 0,
+          "y": 0,
+          "z": 1000,
+          "width": 1280,
+          "height": 70,
+          "config": "{\"name\": \"a364ef362b845a0ca\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 0, \"y\": 0, \"z\": 1000, \"width\": 1280, \"height\": 70}}], \"singleVisual\": {\"visualType\": \"textbox\", \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {\"paragraphs\": [{\"textRuns\": [{\"value\": \"Budget 2027 · Pontos de atenção\", \"textStyle\": {\"fontWeight\": \"bold\", \"fontSize\": \"20pt\", \"color\": \"#FFFFFF\", \"fontFamily\": \"Segoe UI\"}}]}, {\"textRuns\": [{\"value\": \"Itens cuja projeção, no ritmo dos meses fechados, passa do budget anual (despesas) ou fica abaixo do previsto (receitas)\", \"textStyle\": {\"fontWeight\": \"normal\", \"fontSize\": \"10pt\", \"color\": \"#C8D6EA\", \"fontFamily\": \"Segoe UI\"}}]}]}}]}, \"vcObjects\": {\"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#0A1F3D'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 0,
+          "y": 70,
+          "z": 1001,
+          "width": 1280,
+          "height": 5,
+          "config": "{\"name\": \"e0a35d5cbeca5e888\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 0, \"y\": 70, \"z\": 1001, \"width\": 1280, \"height\": 5}}], \"singleVisual\": {\"visualType\": \"textbox\", \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {\"paragraphs\": [{\"textRuns\": [{\"value\": \" \", \"textStyle\": {\"fontWeight\": \"normal\", \"fontSize\": \"1pt\", \"color\": \"#D4B26A\", \"fontFamily\": \"Segoe UI\"}}]}]}}]}, \"vcObjects\": {\"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#D4B26A'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 24,
+          "y": 88,
+          "z": 2000,
+          "width": 220,
+          "height": 62,
+          "config": "{\"name\": \"f2bb42171b075d3fa\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 24, \"y\": 88, \"z\": 2000, \"width\": 220, \"height\": 62}}], \"singleVisual\": {\"visualType\": \"slicer\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Values\": [{\"queryRef\": \"Itens.Entidade\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"i\", \"Entity\": \"Itens\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"i\"}}, \"Property\": \"Entidade\"}, \"Name\": \"Itens.Entidade\"}]}, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Dropdown'\"}}}}}], \"header\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Entidade'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#0A1F3D'\"}}}}}}}]}, \"vcObjects\": {\"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#E1E5EA'\"}}}}}, \"radius\": {\"expr\": {\"Literal\": {\"Value\": \"10D\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 256,
+          "y": 88,
+          "z": 0,
+          "width": 500,
+          "height": 62,
+          "config": "{\"name\": \"763165783aec58c1b\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 256, \"y\": 88, \"z\": 0, \"width\": 500, \"height\": 62}}], \"singleVisual\": {\"visualType\": \"card\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Values\": [{\"queryRef\": \"Medidas.Situação do período\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"d\", \"Entity\": \"Medidas\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"d\"}}, \"Property\": \"Situação do período\"}, \"Name\": \"Medidas.Situação do período\"}]}, \"objects\": {\"labels\": [{\"properties\": {\"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#0A1F3D'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"20D\"}}}, \"labelDisplayUnits\": {\"expr\": {\"Literal\": {\"Value\": \"1D\"}}}}}], \"categoryLabels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Período'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#0A1F3D'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"10D\"}}}, \"bold\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#E1E5EA'\"}}}}}, \"radius\": {\"expr\": {\"Literal\": {\"Value\": \"10D\"}}}}}], \"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 768,
+          "y": 88,
+          "z": 1000,
+          "width": 488,
+          "height": 62,
+          "config": "{\"name\": \"2dae8ceeb07e5e1d8\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 768, \"y\": 88, \"z\": 1000, \"width\": 488, \"height\": 62}}], \"singleVisual\": {\"visualType\": \"textbox\", \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {\"paragraphs\": [{\"textRuns\": [{\"value\": \"Projeção = realizado acumulado ÷ meses fechados × 12.\", \"textStyle\": {\"fontWeight\": \"normal\", \"fontSize\": \"9pt\", \"color\": \"#0A1F3D\", \"fontFamily\": \"Segoe UI\"}}]}, {\"textRuns\": [{\"value\": \"Itens sazonais (13º, PPR, colônia de férias, repasses) podem distorcer.\", \"textStyle\": {\"fontWeight\": \"normal\", \"fontSize\": \"9pt\", \"color\": \"#5D6476\", \"fontFamily\": \"Segoe UI\"}}]}]}}]}, \"vcObjects\": {\"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 24,
+          "y": 162,
+          "z": 0,
+          "width": 1232,
+          "height": 538,
+          "config": "{\"name\": \"24a974d28e4a5420b\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 24, \"y\": 162, \"z\": 0, \"width\": 1232, \"height\": 538}}], \"singleVisual\": {\"visualType\": \"tableEx\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Values\": [{\"queryRef\": \"Itens.Tipo\"}, {\"queryRef\": \"Itens.Entidade\"}, {\"queryRef\": \"Itens.Grupo\"}, {\"queryRef\": \"Itens.Item\"}, {\"queryRef\": \"Medidas.Budget 2027\"}, {\"queryRef\": \"Medidas.Realizado acumulado\"}, {\"queryRef\": \"Medidas.% do Budget anual\"}, {\"queryRef\": \"Medidas.Projeção 2027\"}, {\"queryRef\": \"Medidas.Diferença projeção x budget\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"i\", \"Entity\": \"Itens\", \"Type\": 0}, {\"Name\": \"d\", \"Entity\": \"Medidas\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"i\"}}, \"Property\": \"Tipo\"}, \"Name\": \"Itens.Tipo\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"i\"}}, \"Property\": \"Entidade\"}, \"Name\": \"Itens.Entidade\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"i\"}}, \"Property\": \"Grupo\"}, \"Name\": \"Itens.Grupo\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"i\"}}, \"Property\": \"Item\"}, \"Name\": \"Itens.Item\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"d\"}}, \"Property\": \"Budget 2027\"}, \"Name\": \"Medidas.Budget 2027\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"d\"}}, \"Property\": \"Realizado acumulado\"}, \"Name\": \"Medidas.Realizado acumulado\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"d\"}}, \"Property\": \"% do Budget anual\"}, \"Name\": \"Medidas.% do Budget anual\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"d\"}}, \"Property\": \"Projeção 2027\"}, \"Name\": \"Medidas.Projeção 2027\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"d\"}}, \"Property\": \"Diferença projeção x budget\"}, \"Name\": \"Medidas.Diferença projeção x budget\"}], \"OrderBy\": [{\"Direction\": 2, \"Expression\": {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"d\"}}, \"Property\": \"Diferença projeção x budget\"}}}]}, \"objects\": {\"columnHeaders\": [{\"properties\": {\"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"backColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#12305A'\"}}}}}, \"bold\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Itens em risco (aparecem quando houver realizado de 2027)'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#0A1F3D'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"11D\"}}}, \"bold\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#E1E5EA'\"}}}}}, \"radius\": {\"expr\": {\"Literal\": {\"Value\": \"10D\"}}}}}], \"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}]}}}",
+          "filters": "[{\"name\": \"fRisco2000\", \"expression\": {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Entity\": \"Medidas\"}}, \"Property\": \"Diferença projeção x budget\"}}, \"filter\": {\"Version\": 2, \"From\": [{\"Name\": \"d\", \"Entity\": \"Medidas\", \"Type\": 0}], \"Where\": [{\"Condition\": {\"Comparison\": {\"ComparisonKind\": 1, \"Left\": {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"d\"}}, \"Property\": \"Diferença projeção x budget\"}}, \"Right\": {\"Literal\": {\"Value\": \"2000D\"}}}}}]}, \"type\": \"Advanced\", \"howCreated\": 1}]"
+        }
+      ]
+    }
+  ]
+}

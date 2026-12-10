@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "Budget2027"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "5fe12965-6925-50bb-bd61-5694059562ef"
+  }
+}

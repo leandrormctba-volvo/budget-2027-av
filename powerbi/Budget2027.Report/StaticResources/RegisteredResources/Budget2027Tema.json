@@ -1,0 +1,33 @@
+{
+  "name": "Budget 2027 · azul-marinho",
+  "dataColors": [
+    "#12305A",
+    "#B4C3D6",
+    "#D4B26A",
+    "#7F97B8",
+    "#2A7D5F",
+    "#C8553D",
+    "#1D4176",
+    "#5D6476"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#1C1F2B",
+  "tableAccent": "#12305A",
+  "good": "#2A7D5F",
+  "bad": "#C8553D",
+  "neutral": "#D4B26A",
+  "textClasses": {
+    "label": {
+      "fontFace": "Segoe UI",
+      "color": "#1C1F2B"
+    },
+    "title": {
+      "fontFace": "Segoe UI Semibold",
+      "color": "#0A1F3D"
+    },
+    "callout": {
+      "fontFace": "Segoe UI Semibold",
+      "color": "#0A1F3D"
+    }
+  }
+}
